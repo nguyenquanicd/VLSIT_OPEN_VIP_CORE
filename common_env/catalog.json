@@ -1,0 +1,24 @@
+{
+  "flow": {
+    "repository": "https://github.com/nguyenquanicd/VLSIT_ASIC_VIP_DESIGN_AI_FLOW",
+    "commit": "d27f1da35e6d1f98e8bb7e8c56198c0ad0cf99b4",
+    "rule": "2.1"
+  },
+  "vips": [
+    {"id": "001", "tag": "apb", "protocol": "APB4"},
+    {"id": "002", "tag": "axi", "protocol": "AXI4"},
+    {"id": "003", "tag": "ahblite", "protocol": "AHB-Lite"},
+    {"id": "004", "tag": "tlul", "protocol": "TileLink-UL"},
+    {"id": "005", "tag": "uart", "protocol": "UART"},
+    {"id": "006", "tag": "i2c", "protocol": "I2C"},
+    {"id": "007", "tag": "spi", "protocol": "SPI / QSPI / OSPI"},
+    {"id": "008", "tag": "can", "protocol": "CAN"},
+    {"id": "009", "tag": "i2s", "protocol": "I2S"},
+    {"id": "010", "tag": "gpio", "protocol": "GPIO"},
+    {"id": "011", "tag": "hyperbus", "protocol": "HyperBus"},
+    {"id": "012", "tag": "usb20", "protocol": "USB 2.0"},
+    {"id": "013", "tag": "i3c", "protocol": "I3C"},
+    {"id": "014", "tag": "jtag", "protocol": "JTAG"},
+    {"id": "015", "tag": "axi4s", "protocol": "AXI4-Stream"}
+  ]
+}
