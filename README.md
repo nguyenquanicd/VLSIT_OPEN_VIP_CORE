@@ -31,21 +31,21 @@ Các lệnh Make tương đương là `make checkout bootstrap list check test`.
 
 | ID | Repo GitHub | Thư mục | Commit | Phạm vi hiện tại |
 |---|---|---|---|---|
-| 001 | [APB4](https://github.com/nguyenquanicd/VLSIT_APB_VIP) | [`apb_vip/`](apb_vip) | [`732c8a0a8a`](https://github.com/nguyenquanicd/VLSIT_APB_VIP/tree/732c8a0a8a237f46a656a545ff7f70f1553c5d5b) | APB5 setup through completion |
-| 002 | [AXI4](https://github.com/nguyenquanicd/VLSIT_AXI_VIP) | [`axi_vip/`](axi_vip) | [`2b1a780b5f`](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/tree/2b1a780b5f85c7ebfe20271e3fea86dafe300546) | AXI burst reconstruction across five channels |
-| 003 | [AHB-Lite](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP) | [`ahblite_vip/`](ahblite_vip) | [`1f2c0dec5e`](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/tree/1f2c0dec5edba2636a89c7f77e7b4f7be3e12d7d) | AHB address and data phase correlation |
-| 004 | [TileLink-UL](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP) | [`tlul_vip/`](tlul_vip) | [`5fd9f5b374`](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/tree/5fd9f5b3746d5acc351af2d17e5336806169efc3) | TL-UL request and reply correlation |
+| 001 | [APB4](https://github.com/nguyenquanicd/VLSIT_APB_VIP) | [`apb_vip/`](apb_vip) | [`e8410313b8`](https://github.com/nguyenquanicd/VLSIT_APB_VIP/tree/e8410313b8b9337c90a4885b5512854fd6cc0486) | APB5 setup through completion |
+| 002 | [AXI4](https://github.com/nguyenquanicd/VLSIT_AXI_VIP) | [`axi_vip/`](axi_vip) | [`7e056bee95`](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/tree/7e056bee95290cd5118d01b2c70a2c804b987d67) | AXI burst reconstruction across five channels |
+| 003 | [AHB-Lite](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP) | [`ahblite_vip/`](ahblite_vip) | [`27eb3072ea`](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/tree/27eb3072ea067b6abccc2c330241563e7e5e3874) | AHB address and data phase correlation |
+| 004 | [TileLink-UL](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP) | [`tlul_vip/`](tlul_vip) | [`c845747620`](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/tree/c845747620bb2d8c8e30720801c139432b1199b0) | TL-UL request and reply correlation |
 | 005 | [UART](https://github.com/nguyenquanicd/VLSIT_UART_VIP) | [`uart_vip/`](uart_vip) | [`a033f16c5d`](https://github.com/nguyenquanicd/VLSIT_UART_VIP/tree/a033f16c5da585092dd2310e762223b312e3842d) | Independent TX and RX characters |
 | 006 | [I2C](https://github.com/nguyenquanicd/VLSIT_I2C_VIP) | [`i2c_vip/`](i2c_vip) | [`f28e869366`](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/tree/f28e869366c83b66b55fa70fe59a2a07393449c1) | START, repeated START and 10-bit segments |
 | 007 | [SPI / QSPI / OSPI](https://github.com/nguyenquanicd/VLSIT_SPI_VIP) | [`spi_vip/`](spi_vip) | [`405dd06d48`](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/tree/405dd06d482a9fb7b35881182c568b4c8e6ea8b2) | Chip-select frames with per-phase formats |
 | 008 | [CAN](https://github.com/nguyenquanicd/VLSIT_CAN_VIP) | [`can_vip/`](can_vip) | [`64d4197406`](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/tree/64d4197406c4430c754142ca17d0385d3581a526) | Classical and FD frame extraction |
 | 009 | [I2S](https://github.com/nguyenquanicd/VLSIT_I2S_VIP) | [`i2s_vip/`](i2s_vip) | [`89edfe0338`](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/tree/89edfe0338080ae486a9e87e1d4c7be221770a40) | Stereo and TDM frame extraction |
-| 010 | [GPIO](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP) | [`gpio_vip/`](gpio_vip) | [`84a4d49094`](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/tree/84a4d4909490ce9e05a865150276da8f9ab6fe97) | Resolved GPIO transition records |
+| 010 | [GPIO](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP) | [`gpio_vip/`](gpio_vip) | [`f61c1ae02b`](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/tree/f61c1ae02b0e1625ee0088db36f2539d917ddd6e) | Resolved GPIO transition records |
 | 011 | [HyperBus](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP) | [`hyperbus_vip/`](hyperbus_vip) | [`0ba40cdf58`](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/tree/0ba40cdf5886e2f8cebfdf46b9689ee5ec5bc8fb) | HyperBus CA, latency and DDR reconstruction |
 | 012 | [USB 2.0](https://github.com/nguyenquanicd/VLSIT_USB20_VIP) | [`usb20_vip/`](usb20_vip) | [`6e09668a36`](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/tree/6e09668a36aca25391474bedbcbdbaeb2fd8db79) | USB FS and HS packet boundaries |
 | 013 | [I3C](https://github.com/nguyenquanicd/VLSIT_I3C_VIP) | [`i3c_vip/`](i3c_vip) | [`e22baa566d`](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/tree/e22baa566db419450ec0ea8af3a87383bfd83705) | SDR segments and HDR-DDR symbols |
 | 014 | [JTAG](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP) | [`jtag_vip/`](jtag_vip) | [`88709d9e2a`](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/tree/88709d9e2a95a8d78cba69b4ad9456c1f5ff38be) | TAP instruction and data scans |
-| 015 | [AXI4-Stream](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP) | [`axi4s_vip/`](axi4s_vip) | [`4ff5b4f793`](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/tree/4ff5b4f793e3dd564066c94e7668bc2fa3a8c91d) | Per-stream packet reassembly |
+| 015 | [AXI4-Stream](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP) | [`axi4s_vip/`](axi4s_vip) | [`c0fbf2b38e`](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/tree/c0fbf2b38e91c6b23ed6922b22c459aab4583c4c) | Per-stream packet reassembly |
 
 Tag dài 2–8 ký tự, bắt đầu bằng chữ thường, chỉ gồm chữ thường và chữ số. Mã catalog độc lập với mã thiết kế RTL. Phiên bản giao thức và phạm vi cuối cùng được xác nhận trong đặc tả đã duyệt.
 
