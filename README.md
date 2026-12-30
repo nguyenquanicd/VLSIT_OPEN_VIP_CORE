@@ -32,7 +32,7 @@ Các lệnh Make tương đương là `make checkout bootstrap list check test`.
 | ID | Repo GitHub | Thư mục | Commit | Phạm vi hiện tại |
 |---|---|---|---|---|
 | 001 | [APB4](https://github.com/nguyenquanicd/VLSIT_APB_VIP) | [`apb_vip/`](apb_vip) | [`e8410313b8`](https://github.com/nguyenquanicd/VLSIT_APB_VIP/tree/e8410313b8b9337c90a4885b5512854fd6cc0486) | APB5 setup through completion |
-| 002 | [AXI4](https://github.com/nguyenquanicd/VLSIT_AXI_VIP) | [`axi_vip/`](axi_vip) | [`7e056bee95`](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/tree/7e056bee95290cd5118d01b2c70a2c804b987d67) | AXI burst reconstruction across five channels |
+| 002 | [AXI4](https://github.com/nguyenquanicd/VLSIT_AXI_VIP) | [`axi_vip/`](axi_vip) | [`55419263b7`](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/tree/55419263b7fce2dee40507d21d7cdf6f248e2f39) | AXI burst reconstruction across five channels |
 | 003 | [AHB-Lite](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP) | [`ahblite_vip/`](ahblite_vip) | [`27eb3072ea`](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/tree/27eb3072ea067b6abccc2c330241563e7e5e3874) | AHB address and data phase correlation |
 | 004 | [TileLink-UL](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP) | [`tlul_vip/`](tlul_vip) | [`c845747620`](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/tree/c845747620bb2d8c8e30720801c139432b1199b0) | TL-UL request and reply correlation |
 | 005 | [UART](https://github.com/nguyenquanicd/VLSIT_UART_VIP) | [`uart_vip/`](uart_vip) | [`a033f16c5d`](https://github.com/nguyenquanicd/VLSIT_UART_VIP/tree/a033f16c5da585092dd2310e762223b312e3842d) | Independent TX and RX characters |
