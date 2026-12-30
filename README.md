@@ -44,7 +44,7 @@ Các lệnh Make tương đương là `make checkout bootstrap list check test`.
 | 011 | [HyperBus](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP) | [`hyperbus_vip/`](hyperbus_vip) | [`0ba40cdf58`](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/tree/0ba40cdf5886e2f8cebfdf46b9689ee5ec5bc8fb) | HyperBus CA, latency and DDR reconstruction |
 | 012 | [USB 2.0](https://github.com/nguyenquanicd/VLSIT_USB20_VIP) | [`usb20_vip/`](usb20_vip) | [`85f5604133`](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/tree/85f56041337351a29fef60439775107b75feb098) | USB FS and HS packet boundaries |
 | 013 | [I3C](https://github.com/nguyenquanicd/VLSIT_I3C_VIP) | [`i3c_vip/`](i3c_vip) | [`bae7f173b7`](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/tree/bae7f173b7bdff7f6c2e59eb4d905a9de015f531) | SDR segments and HDR-DDR symbols |
-| 014 | [JTAG](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP) | [`jtag_vip/`](jtag_vip) | [`88709d9e2a`](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/tree/88709d9e2a95a8d78cba69b4ad9456c1f5ff38be) | TAP instruction and data scans |
+| 014 | [JTAG](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP) | [`jtag_vip/`](jtag_vip) | [`b5bda099b6`](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/tree/b5bda099b6ab97a22cd66483b381f8d18a60b478) | TAP instruction and data scans |
 | 015 | [AXI4-Stream](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP) | [`axi4s_vip/`](axi4s_vip) | [`c0fbf2b38e`](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/tree/c0fbf2b38e91c6b23ed6922b22c459aab4583c4c) | Per-stream packet reassembly |
 
 Tag dài 2–8 ký tự, bắt đầu bằng chữ thường, chỉ gồm chữ thường và chữ số. Mã catalog độc lập với mã thiết kế RTL. Phiên bản giao thức và phạm vi cuối cùng được xác nhận trong đặc tả đã duyệt.
