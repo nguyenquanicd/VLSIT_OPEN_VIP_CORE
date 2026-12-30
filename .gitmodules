@@ -1,1 +1,45 @@
-# Reserved for actual <tag>_vip gitlinks. Planned VIPs live in common_env/catalog.json.
+[submodule "apb_vip"]
+	path = apb_vip
+	url = https://github.com/nguyenquanicd/VLSIT_APB_VIP.git
+[submodule "axi_vip"]
+	path = axi_vip
+	url = https://github.com/nguyenquanicd/VLSIT_AXI_VIP.git
+[submodule "ahblite_vip"]
+	path = ahblite_vip
+	url = https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP.git
+[submodule "tlul_vip"]
+	path = tlul_vip
+	url = https://github.com/nguyenquanicd/VLSIT_TLUL_VIP.git
+[submodule "uart_vip"]
+	path = uart_vip
+	url = https://github.com/nguyenquanicd/VLSIT_UART_VIP.git
+[submodule "i2c_vip"]
+	path = i2c_vip
+	url = https://github.com/nguyenquanicd/VLSIT_I2C_VIP.git
+[submodule "spi_vip"]
+	path = spi_vip
+	url = https://github.com/nguyenquanicd/VLSIT_SPI_VIP.git
+[submodule "can_vip"]
+	path = can_vip
+	url = https://github.com/nguyenquanicd/VLSIT_CAN_VIP.git
+[submodule "i2s_vip"]
+	path = i2s_vip
+	url = https://github.com/nguyenquanicd/VLSIT_I2S_VIP.git
+[submodule "gpio_vip"]
+	path = gpio_vip
+	url = https://github.com/nguyenquanicd/VLSIT_GPIO_VIP.git
+[submodule "hyperbus_vip"]
+	path = hyperbus_vip
+	url = https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP.git
+[submodule "usb20_vip"]
+	path = usb20_vip
+	url = https://github.com/nguyenquanicd/VLSIT_USB20_VIP.git
+[submodule "i3c_vip"]
+	path = i3c_vip
+	url = https://github.com/nguyenquanicd/VLSIT_I3C_VIP.git
+[submodule "jtag_vip"]
+	path = jtag_vip
+	url = https://github.com/nguyenquanicd/VLSIT_JTAG_VIP.git
+[submodule "axi4s_vip"]
+	path = axi4s_vip
+	url = https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP.git
