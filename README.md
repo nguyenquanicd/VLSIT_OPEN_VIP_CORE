@@ -31,10 +31,10 @@ Các lệnh Make tương đương là `make checkout bootstrap list check test`.
 
 | ID | Repo GitHub | Thư mục | Commit | Phạm vi hiện tại |
 |---|---|---|---|---|
-| 001 | [APB4](https://github.com/nguyenquanicd/VLSIT_APB_VIP) | [`apb_vip/`](apb_vip) | [`5f8fcb8d8f`](https://github.com/nguyenquanicd/VLSIT_APB_VIP/tree/5f8fcb8d8f26a8b724cf219ab86e3f1823ff7074) | APB5 setup through completion |
-| 002 | [AXI4](https://github.com/nguyenquanicd/VLSIT_AXI_VIP) | [`axi_vip/`](axi_vip) | [`66a429aab7`](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/tree/66a429aab72940b511a87349bb18fe92134233ed) | AXI burst reconstruction across five channels |
-| 003 | [AHB-Lite](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP) | [`ahblite_vip/`](ahblite_vip) | [`df66b243ff`](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/tree/df66b243ff4b99401f74435044721b06be658fb2) | AHB address and data phase correlation |
-| 004 | [TileLink-UL](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP) | [`tlul_vip/`](tlul_vip) | [`0daa52d3e4`](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/tree/0daa52d3e4006ec6866a4aa3acf6793a2a5091c1) | TL-UL request and reply correlation |
+| 001 | [APB4](https://github.com/nguyenquanicd/VLSIT_APB_VIP) | [`apb_vip/`](apb_vip) | [`b5726640be`](https://github.com/nguyenquanicd/VLSIT_APB_VIP/tree/b5726640be707cdd6d6ed83a535f622a1dd2f7d1) | APB5 setup through completion |
+| 002 | [AXI4](https://github.com/nguyenquanicd/VLSIT_AXI_VIP) | [`axi_vip/`](axi_vip) | [`7bd693cee9`](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/tree/7bd693cee9b27e391bfd2a3fbb0c9b7c8c3959dd) | AXI burst reconstruction across five channels |
+| 003 | [AHB-Lite](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP) | [`ahblite_vip/`](ahblite_vip) | [`130cd816a9`](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/tree/130cd816a92cb535240f06df139ab004ffbff37f) | AHB address and data phase correlation |
+| 004 | [TileLink-UL](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP) | [`tlul_vip/`](tlul_vip) | [`adee2d7669`](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/tree/adee2d7669ed7cb4321dd406111c70ed69ffa8bb) | TL-UL request and reply correlation |
 | 005 | [UART](https://github.com/nguyenquanicd/VLSIT_UART_VIP) | [`uart_vip/`](uart_vip) | [`00bd06390a`](https://github.com/nguyenquanicd/VLSIT_UART_VIP/tree/00bd06390a94f374789eb84a548cb544cb81d1f7) | Independent TX and RX characters |
 | 006 | [I2C](https://github.com/nguyenquanicd/VLSIT_I2C_VIP) | [`i2c_vip/`](i2c_vip) | [`469897afb5`](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/tree/469897afb589c49afb15c50b4d1725d763246efa) | START, repeated START and 10-bit segments |
 | 007 | [SPI / QSPI / OSPI](https://github.com/nguyenquanicd/VLSIT_SPI_VIP) | [`spi_vip/`](spi_vip) | [`8a0cde4f75`](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/tree/8a0cde4f75c195b8e2b2a8b9e7cbb414dc2b67dc) | Chip-select frames with per-phase formats |
