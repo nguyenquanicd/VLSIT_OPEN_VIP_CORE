@@ -31,9 +31,9 @@ Các lệnh Make tương đương là `make checkout bootstrap list check test`.
 
 | ID | Repo GitHub | Thư mục | Commit | Phạm vi hiện tại |
 |---|---|---|---|---|
-| 001 | [APB4](https://github.com/nguyenquanicd/VLSIT_APB_VIP) | [`apb_vip/`](apb_vip) | [`1777fd9e6c`](https://github.com/nguyenquanicd/VLSIT_APB_VIP/tree/1777fd9e6c7652ff4c8b5ec4b4760df3fd0c46f7) | APB5 setup through completion |
+| 001 | [APB4](https://github.com/nguyenquanicd/VLSIT_APB_VIP) | [`apb_vip/`](apb_vip) | [`de3b5f954c`](https://github.com/nguyenquanicd/VLSIT_APB_VIP/tree/de3b5f954c450f3c10c1ec5efd936d47f70e7735) | APB5 setup through completion |
 | 002 | [AXI4](https://github.com/nguyenquanicd/VLSIT_AXI_VIP) | [`axi_vip/`](axi_vip) | [`2a0bb071c1`](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/tree/2a0bb071c1a0d7d97dc1a13ff7399fcb6128c225) | AXI burst reconstruction across five channels |
-| 003 | [AHB-Lite](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP) | [`ahblite_vip/`](ahblite_vip) | [`2a360ce347`](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/tree/2a360ce347d0af76aa17e4f5bb741cf324187540) | AHB address and data phase correlation |
+| 003 | [AHB-Lite](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP) | [`ahblite_vip/`](ahblite_vip) | [`17202d05a7`](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/tree/17202d05a7cdaa1b934461717db9357ac570591c) | AHB address and data phase correlation |
 | 004 | [TileLink-UL](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP) | [`tlul_vip/`](tlul_vip) | [`d8fb223e08`](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/tree/d8fb223e0849209258f24b6b578cd34be4b234bb) | TL-UL request and reply correlation |
 | 005 | [UART](https://github.com/nguyenquanicd/VLSIT_UART_VIP) | [`uart_vip/`](uart_vip) | [`097429141a`](https://github.com/nguyenquanicd/VLSIT_UART_VIP/tree/097429141a2fbe571b6a6badebcfe0bf57853963) | Independent TX and RX characters |
 | 006 | [I2C](https://github.com/nguyenquanicd/VLSIT_I2C_VIP) | [`i2c_vip/`](i2c_vip) | [`8592aa0e2a`](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/tree/8592aa0e2a83ca22898c53d7500c8dbabd158a10) | START, repeated START and 10-bit segments |
