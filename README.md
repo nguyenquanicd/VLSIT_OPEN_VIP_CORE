@@ -31,10 +31,10 @@ Các lệnh Make tương đương là `make checkout bootstrap list check test`.
 
 | ID | Repo GitHub | Thư mục | Commit | Phạm vi hiện tại |
 |---|---|---|---|---|
-| 001 | [APB4](https://github.com/nguyenquanicd/VLSIT_APB_VIP) | [`apb_vip/`](apb_vip) | [`ea579f616d`](https://github.com/nguyenquanicd/VLSIT_APB_VIP/tree/ea579f616dc95ada93b5f76c7b5aa78dc3e518f2) | APB5 setup through completion |
-| 002 | [AXI4](https://github.com/nguyenquanicd/VLSIT_AXI_VIP) | [`axi_vip/`](axi_vip) | [`c3a8451fbd`](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/tree/c3a8451fbdc316974f0568abc7b1b9a234fd4c88) | AXI burst reconstruction across five channels |
-| 003 | [AHB-Lite](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP) | [`ahblite_vip/`](ahblite_vip) | [`a92e709ee2`](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/tree/a92e709ee273967dcaf04f279bc2f8453fc04b26) | AHB address and data phase correlation |
-| 004 | [TileLink-UL](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP) | [`tlul_vip/`](tlul_vip) | [`1397402b56`](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/tree/1397402b56f692335921c80cef9ef9d0e7d3975d) | TL-UL request and reply correlation |
+| 001 | [APB4](https://github.com/nguyenquanicd/VLSIT_APB_VIP) | [`apb_vip/`](apb_vip) | [`1777fd9e6c`](https://github.com/nguyenquanicd/VLSIT_APB_VIP/tree/1777fd9e6c7652ff4c8b5ec4b4760df3fd0c46f7) | APB5 setup through completion |
+| 002 | [AXI4](https://github.com/nguyenquanicd/VLSIT_AXI_VIP) | [`axi_vip/`](axi_vip) | [`acc6022277`](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/tree/acc6022277dba4130bc0af20faf58d81d8cc9776) | AXI burst reconstruction across five channels |
+| 003 | [AHB-Lite](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP) | [`ahblite_vip/`](ahblite_vip) | [`2a360ce347`](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/tree/2a360ce347d0af76aa17e4f5bb741cf324187540) | AHB address and data phase correlation |
+| 004 | [TileLink-UL](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP) | [`tlul_vip/`](tlul_vip) | [`60548ac59e`](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/tree/60548ac59e86e0e083998afa2a79631a97891b6d) | TL-UL request and reply correlation |
 | 005 | [UART](https://github.com/nguyenquanicd/VLSIT_UART_VIP) | [`uart_vip/`](uart_vip) | [`097429141a`](https://github.com/nguyenquanicd/VLSIT_UART_VIP/tree/097429141a2fbe571b6a6badebcfe0bf57853963) | Independent TX and RX characters |
 | 006 | [I2C](https://github.com/nguyenquanicd/VLSIT_I2C_VIP) | [`i2c_vip/`](i2c_vip) | [`8592aa0e2a`](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/tree/8592aa0e2a83ca22898c53d7500c8dbabd158a10) | START, repeated START and 10-bit segments |
 | 007 | [SPI / QSPI / OSPI](https://github.com/nguyenquanicd/VLSIT_SPI_VIP) | [`spi_vip/`](spi_vip) | [`19ba8df867`](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/tree/19ba8df867bd3728836bb51220b584bde477c475) | Chip-select frames with per-phase formats |
@@ -45,7 +45,7 @@ Các lệnh Make tương đương là `make checkout bootstrap list check test`.
 | 012 | [USB 2.0](https://github.com/nguyenquanicd/VLSIT_USB20_VIP) | [`usb20_vip/`](usb20_vip) | [`d6d07fa047`](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/tree/d6d07fa0476842e4f4de80d41b884d27671bf379) | USB FS and HS packet boundaries |
 | 013 | [I3C](https://github.com/nguyenquanicd/VLSIT_I3C_VIP) | [`i3c_vip/`](i3c_vip) | [`448ca9f31c`](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/tree/448ca9f31c2c10c4e786c234f92af1c091b44fb4) | SDR segments and HDR-DDR symbols |
 | 014 | [JTAG](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP) | [`jtag_vip/`](jtag_vip) | [`f74743394a`](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/tree/f74743394a4247d4cda84badea2bd6345b7030e1) | TAP instruction and data scans |
-| 015 | [AXI4-Stream](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP) | [`axi4s_vip/`](axi4s_vip) | [`4689330cfb`](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/tree/4689330cfbb7b102537d03481682a434caf6f2b3) | Per-stream packet reassembly |
+| 015 | [AXI4-Stream](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP) | [`axi4s_vip/`](axi4s_vip) | [`e486a29934`](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/tree/e486a299344d1f38ca5fa93c6cf3e729581afa39) | Per-stream packet reassembly |
 
 Tag dài 2–8 ký tự, bắt đầu bằng chữ thường, chỉ gồm chữ thường và chữ số. Mã catalog độc lập với mã thiết kế RTL. Phiên bản giao thức và phạm vi cuối cùng được xác nhận trong đặc tả đã duyệt.
 
