@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 5 of 15 (33.3%) |
-| Implemented milestones in this inventory | 17 of 19 (89.5%) |
+| Implemented milestones in this inventory | 19 of 19 (100%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -29,10 +29,10 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | I3C | Async Mode 0 IBI timestamping | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/743bd71918efd465d0aea012c5039739e238fec4/spec/mode0_ibi.md) |
 | I3C | Multi-Lane preparation before controller handoff | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/743bd71918efd465d0aea012c5039739e238fec4/spec/handoff_lanes.md) |
 | I3C | SDR MLANE GET connectivity signaling on additional SDA lanes | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/743bd71918efd465d0aea012c5039739e238fec4/spec/mlane_sdr_connectivity.md) |
-| JTAG | BSDL cell layout, distinct SAMPLE/PRELOAD, and shared controls in controller and responder | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/7d12929fbe33509a58e770dbb776f05e0585f40b/spec/bsdl_tap_map.md) |
-| JTAG | INTEST core input stimulus, output capture and controlled single stepping | Open | [IEEE 1149.1, section 8.9](https://eecs.wsu.edu/~ee434/dhkim/Tutorial/JTAG_STD1149_1.pdf#page=60) |
-| JTAG | RUNBIST instruction, Run-Test/Idle execution and result scan | Open | [IEEE 1149.1, section 8.10](https://eecs.wsu.edu/~ee434/dhkim/Tutorial/JTAG_STD1149_1.pdf#page=63) |
+| JTAG | BSDL cell layout, distinct SAMPLE/PRELOAD, and shared controls in controller and responder | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/253d0a49ef7591ec24007fa8b668faeeda35f2b2/spec/bsdl_tap_map.md) |
+| JTAG | INTEST core input stimulus, output capture and controlled single stepping | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/253d0a49ef7591ec24007fa8b668faeeda35f2b2/spec/internal_test.md) |
+| JTAG | RUNBIST instruction, Run-Test/Idle execution and result scan | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/253d0a49ef7591ec24007fa8b668faeeda35f2b2/spec/internal_test.md) |
 
 ## Published cycle
 
-Added a BSDL-mapped TAP responder, independent SAMPLE and PRELOAD encodings, and controller-side validation for shared output enables. INTEST and RUNBIST entered the inventory as open items.
+Implemented INTEST core stimulus and single stepping, RUNBIST execution and stable result scans, controller dwell per DR frame, and passive Run-Test/Idle clock counts.
