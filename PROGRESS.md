@@ -3,8 +3,8 @@
 | Measure | Current progress |
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
-| VIPs represented in the milestone inventory below | 8 of 15 (53.3%) |
-| Implemented milestones in this inventory | 29 of 29 (100%) |
+| VIPs represented in the milestone inventory below | 9 of 15 (60%) |
+| Implemented milestones in this inventory | 30 of 31 (96.8%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -39,10 +39,12 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | I2C | Device ID selection and repeated-START read across controller, responder, and monitor | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9dd839ed3c3cd7b9771a3b291b26d825b2034efe/spec/reserved_address_services.md) |
 | I2C | Optional START byte preamble with released ninth bit and repeated START | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9dd839ed3c3cd7b9771a3b291b26d825b2034efe/spec/start_byte.md) |
 | I2C | Ultra Fast-mode push-pull controller, write-only target, and passive decoder | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9dd839ed3c3cd7b9771a3b291b26d825b2034efe/spec/ultra_fast_mode.md) |
-| SPI | Standard SPI NOR Quad I/O continuous reads and burst wrap | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/36a6101384cd2db710e866621d7942018ca20c75/spec/quad_io_continuous.md) |
-| SPI | QPI instruction transport, entry and exit, read parameters and wrapped reads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/36a6101384cd2db710e866621d7942018ca20c75/spec/qpi_dual_io.md) |
-| SPI | Dual I/O continuous read with opcode omission and mode exit | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/36a6101384cd2db710e866621d7942018ca20c75/spec/qpi_dual_io.md) |
+| SPI | Standard SPI NOR Quad I/O continuous reads and burst wrap | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/33ba7dc4d1ee1c3c0efa89b637f47d5c2fa1f83a/spec/quad_io_continuous.md) |
+| SPI | QPI instruction transport, entry and exit, read parameters and wrapped reads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/33ba7dc4d1ee1c3c0efa89b637f47d5c2fa1f83a/spec/qpi_dual_io.md) |
+| SPI | Dual I/O continuous read with opcode omission and mode exit | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/33ba7dc4d1ee1c3c0efa89b637f47d5c2fa1f83a/spec/qpi_dual_io.md) |
+| AXI | AXI4-Lite manager, subordinate and passive roles with optional ordered ID reflection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/83370aa1aa091d28ef2897fd8631d9cfdacd2cda/spec/axi4_lite.md) |
+| AXI | Full AXI burst-to-Lite conversion with address progression, width conversion and response aggregation | Open | [Arm IHI 0022H.c, section B1.3](https://documentation-service.arm.com/static/602a9df190ee6824a1e02b98#page=123) |
 
 ## Published cycle
 
-Added QPI entry and exit, read parameters and wrapped reads, and Dual I/O continuous reads. Controller and passive monitor track mode and continuation per chip select.
+Added native AXI4-Lite pins, linked roles with ordered ID reflection, and a single-beat UVM sequence. Full burst conversion entered the inventory as an open item. Updated the SPI QPI pin to the commit that disambiguates SystemVerilog conditional expressions.
