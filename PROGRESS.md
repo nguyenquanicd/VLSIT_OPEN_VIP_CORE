@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 7 of 15 (46.7%) |
-| Implemented milestones in this inventory | 24 of 25 (96%) |
+| Implemented milestones in this inventory | 25 of 26 (96.2%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -35,10 +35,11 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | CAN | CAN FD transmitter delay compensation with automatic measurement and manual delay | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/eeff01ed649fd06e9a834efa178e295dee4a137b/spec/transmitter_delay_compensation.md) |
 | CAN | Overload frame generation, reactive overload, and delimiter recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/eeff01ed649fd06e9a834efa178e295dee4a137b/spec/overload_restricted.md) |
 | CAN | Restricted operation with valid-frame ACK and suppressed frame/error/overload transmission | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/eeff01ed649fd06e9a834efa178e295dee4a137b/spec/overload_restricted.md) |
-| I2C | General Call software reset, address programming, and hardware controller payloads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/2b608a8916119d979b6bad9702049af33a1e40f4/spec/reserved_address_services.md) |
-| I2C | Device ID selection and repeated-START read across controller, responder, and monitor | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/2b608a8916119d979b6bad9702049af33a1e40f4/spec/reserved_address_services.md) |
-| I2C | Optional START byte preamble with released ninth bit and repeated START | Open | [NXP UM10204, section 3.1.15](https://www.nxp.com/docs/en/user-guide/UM10204.pdf#page=18) |
+| I2C | General Call software reset, address programming, and hardware controller payloads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e865ca41e75ecc35c667a32512023dbbf75ebfe5/spec/reserved_address_services.md) |
+| I2C | Device ID selection and repeated-START read across controller, responder, and monitor | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e865ca41e75ecc35c667a32512023dbbf75ebfe5/spec/reserved_address_services.md) |
+| I2C | Optional START byte preamble with released ninth bit and repeated START | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e865ca41e75ecc35c667a32512023dbbf75ebfe5/spec/start_byte.md) |
+| I2C | Ultra Fast-mode push-pull controller, write-only target, and passive decoder | Open | [NXP UM10204, section 3.2](https://www.nxp.com/docs/en/user-guide/UM10204.pdf#page=21) |
 
 ## Published cycle
 
-Added General Call and I2C Device ID in the controller, target and passive decoder, plus a UVM command for both services. Added the optional START byte preamble as an open milestone.
+Added the optional START byte before addressed transfer chains, including responder release and passive recognition. Ultra Fast-mode entered the inventory as an open item.
