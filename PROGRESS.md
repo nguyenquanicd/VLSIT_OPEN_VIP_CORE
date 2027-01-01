@@ -3,8 +3,8 @@
 | Measure | Current progress |
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
-| VIPs represented in the milestone inventory below | 11 of 15 (73.3%) |
-| Implemented milestones in this inventory | 33 of 33 (100%) |
+| VIPs represented in the milestone inventory below | 12 of 15 (80%) |
+| Implemented milestones in this inventory | 34 of 34 (100%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -46,7 +46,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | AXI | Full AXI burst-to-Lite conversion with address progression, width conversion and response aggregation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/3b138ae60db49b3a13fbfe6a8bb5d15c1772fd4c/spec/axi_to_lite.md) |
 | AHB-Lite | Shared same-clock bus with pin-only round-robin arbitration and routed data phases | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/996d8b052bac9db8fab6990a5080d02966d74a18/spec/shared_bus.md) |
 | APB | APB5 physical address space routing with per-target masks and local rejection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/0c3cc8321097f1f616fab98c9c6ba0b71cab8480/spec/pas_routing.md) |
+| GPIO | Per-pad electrical calibration with mixed supplies, independent pull resistances and optional input hysteresis | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/411c139e39220a98ecdcb246c17cfb7880ed11a5/spec/pad_calibration.md) |
 
 ## Published cycle
 
-Added APB5 physical address space routing, with per-target masks for Secure, Non-secure, Root and Realm.
+Added GPIO per-pad electrical calibration and optional Schmitt input hysteresis to the RC pad model.
