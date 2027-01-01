@@ -3,8 +3,8 @@
 | Measure | Current progress |
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
-| VIPs represented in the milestone inventory below | 14 of 15 (93.3%) |
-| Implemented milestones in this inventory | 36 of 36 (100%) |
+| VIPs represented in the milestone inventory below | 15 of 15 (100%) |
+| Implemented milestones in this inventory | 37 of 38 (97.4%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -49,7 +49,9 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | GPIO | Per-pad electrical calibration with mixed supplies, independent pull resistances and optional input hysteresis | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/411c139e39220a98ecdcb246c17cfb7880ed11a5/spec/pad_calibration.md) |
 | I2S | Explicit return windows with arbitrary offsets, responder playback and passive gap diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/blob/8362cbdf92aa4739ee7d517b1dc3f122eddb887d/spec/return_windows.md) |
 | TL-UL | Multi-host socket with source ID namespaces, round-robin arbitration and out-of-order reply routing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/8b0edde0cee082dd072d372c4a45a65d8aec8284/spec/host_socket.md) |
+| UART | Bounded multi-edge baud training with parity and stop pattern checks and retry | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/af2adb31c5dc90c37d71bd5cede64c487c307872/spec/edge_training.md) |
+| TL-UL | One-to-many address routing with independent target replies and local decode-error completion | Open | [TL-UL device socket profile](https://opentitan.org/book/hw/ip/tlul/) |
 
 ## Published cycle
 
-Added a TL-UL multi-host socket with round-robin request arbitration, out-of-order reply routing and optional USER check adjustment.
+Added multi-edge UART synchronization and recorded the remaining one-to-many TL-UL routing milestone.
