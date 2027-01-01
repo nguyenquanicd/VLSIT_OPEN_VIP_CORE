@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 63 of 63 (100%) |
+| Implemented milestones in this inventory | 64 of 64 (100%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -25,10 +25,10 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | HyperBus | 128 Mb stacked-device addressing and die-boundary segmentation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/7efe56b38830cf8bf6a90984487cd5efcece7df0/spec/hyperram128.md) |
 | USB 2.0 | Self-powered hub with unswitched VBUS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/643330cfe436b4338b16f8d04f57712acafaa9c8/spec/hub_unswitched_power.md) |
 | USB 2.0 | Set Hub Descriptor through EP0 | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/643330cfe436b4338b16f8d04f57712acafaa9c8/spec/hub_descriptor_update.md) |
-| I3C | Exchange timing CCCs in SDR and HDR-BT | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/743bd71918efd465d0aea012c5039739e238fec4/spec/exchange_timing_cccs.md) |
-| I3C | Async Mode 0 IBI timestamping | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/743bd71918efd465d0aea012c5039739e238fec4/spec/mode0_ibi.md) |
-| I3C | Multi-Lane preparation before controller handoff | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/743bd71918efd465d0aea012c5039739e238fec4/spec/handoff_lanes.md) |
-| I3C | SDR MLANE GET connectivity signaling on additional SDA lanes | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/743bd71918efd465d0aea012c5039739e238fec4/spec/mlane_sdr_connectivity.md) |
+| I3C | Exchange timing CCCs in SDR and HDR-BT | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/exchange_timing_cccs.md) |
+| I3C | Async Mode 0 IBI timestamping | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/mode0_ibi.md) |
+| I3C | Multi-Lane preparation before controller handoff | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/handoff_lanes.md) |
+| I3C | SDR MLANE GET connectivity signaling on additional SDA lanes | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/mlane_sdr_connectivity.md) |
 | JTAG | BSDL cell layout, distinct SAMPLE/PRELOAD, and shared controls in controller and responder | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/2993c327194cc8d4a6ad279d9709e4a755498441/spec/bsdl_tap_map.md) |
 | JTAG | INTEST core input stimulus, output capture and controlled single stepping | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/2993c327194cc8d4a6ad279d9709e4a755498441/spec/internal_test.md) |
 | JTAG | RUNBIST instruction, Run-Test/Idle execution and result scan | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/2993c327194cc8d4a6ad279d9709e4a755498441/spec/internal_test.md) |
@@ -76,7 +76,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | SPI | BFPT-derived mode and wait clocks for dedicated Dual and Quad Output reads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/f4a2ffa103d714fdef0a289aec23d67abab120ad/spec/sfdp_io_reads.md) |
 | APB5 | Address- and PAS-routed PWAKEUP with requester lead, tail and matched parity | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/669fd1cbe4a4c847d30874cf99bf42e446395076/spec/wake_routing.md) |
 | APB5 | Completer startup that requires PWAKEUP before asserting PREADY | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/669fd1cbe4a4c847d30874cf99bf42e446395076/spec/wake_routing.md#completer-startup-that-requires-wake) |
+| I3C | SDR SETAASA for known static-address targets with grouped identity confirmation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/setaasa.md) |
 
 ## Published cycle
 
-Added opt-in wake-qualified PREADY timing to wide and compact APB5 completers.
+Added optional SDR SETAASA for static-address targets, a controller service with reservation and identity confirmation, and passive broadcast decoding.
