@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 108 of 108 (100%) |
+| Implemented milestones in this inventory | 109 of 109 (100%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -46,7 +46,7 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | AXI | Full AXI burst-to-Lite conversion with address progression, width conversion and response aggregation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/74d8b0ab6ebdb342a9ab2a6ef12bc848af9f20cc/spec/axi_to_lite.md) |
 | AHB-Lite | Shared same-clock bus with pin-only round-robin arbitration and routed data phases | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/a0aabe813c8f88ac7e1b0416af916684360c85de/spec/shared_bus.md) |
 | APB | APB5 physical address space routing with per-target masks and local rejection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/669fd1cbe4a4c847d30874cf99bf42e446395076/spec/pas_routing.md) |
-| GPIO | Per-pad electrical calibration with mixed supplies, independent pull resistances and optional input hysteresis | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/3ee2bddbaebbd31e556f0664d6ce136abca30d68/spec/pad_calibration.md) |
+| GPIO | Per-pad electrical calibration with mixed supplies, independent pull resistances and optional input hysteresis | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/4363d5140e25f6e9ba60f4a613db424bc58d85bb/spec/pad_calibration.md) |
 | I2S | Explicit return windows with arbitrary offsets, responder playback and passive gap diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/blob/a0a28c561bd550c3a81746cec7426c27e6bb8816/spec/return_windows.md) |
 | TL-UL | Multi-host socket with source ID namespaces, round-robin arbitration and out-of-order reply routing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/04fcfa133932211cbc0800785f8e3933a382dc3e/spec/host_socket.md) |
 | UART | Bounded multi-edge baud training with parity and stop pattern checks and retry | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/8f1bce7393dddf99d10a5eda14a7428eac17d6a6/spec/edge_training.md) |
@@ -84,7 +84,7 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | HyperBus | HyperRAM CR1 partial-array refresh selection and retention behavior | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5de22ca73778ebdd686ea5df21411616c2d442b6/spec/partial_array_refresh.md) |
 | JTAG | BSDL-defined read-only USERCODE, mixed-chain scanning and passive code extraction | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/410cd30fd3504e65006a4dc7727a2e6d603d558e/spec/usercode.md) |
 | I2S / TDM | Mid-frame BCLK gap detection, responder resynchronization and passive partial-frame reports | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/blob/a0a28c561bd550c3a81746cec7426c27e6bb8816/spec/bclk_gap_timeout.md) |
-| GPIO | Per-pad filtered edge and level IRQs with sticky state, masked delivery and event injection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/3ee2bddbaebbd31e556f0664d6ce136abca30d68/spec/interrupts.md) |
+| GPIO | Per-pad filtered edge and level IRQs with sticky state, masked delivery and event injection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/4363d5140e25f6e9ba60f4a613db424bc58d85bb/spec/interrupts.md) |
 | AXI4-Stream | Full-width output for sinks without TKEEP, with null compaction and TLAST folding | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/62afe6e13695136335bef7edfcc020bb889e1c4b/spec/no_keep_output.md) |
 | CAN | Passive error delimiter and overload observation after nominal-rate violations | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/0c4f31b93100db493d2e00f85207953a91466884/spec/passive_error_spacing.md) |
 | CAN FD | Passive nominal-rate reacquisition after errors during the fast data phase | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/0c4f31b93100db493d2e00f85207953a91466884/spec/passive_error_spacing.md) |
@@ -121,7 +121,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | I2C | Ultra Fast-mode target and passive pin timing with per-segment clock, data and framing diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e40c64ff7d29db54a21cc4c0eb0d9297aea92240/spec/ultra_fast_mode.md#timing-at-the-receive-pins) |
 | JTAG | SVF scan compilation with TAP transitions, header and trailer bits and masked TDO replay | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/410cd30fd3504e65006a4dc7727a2e6d603d558e/spec/svf_replay.md) |
 | AHB-Lite | Atomic matrix address remap after transfer drain, locked sequence release and window validation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/a0aabe813c8f88ac7e1b0416af916684360c85de/spec/map_update.md) |
+| GPIO | Per-pad bus hold with resolved weak digital drive and calibrated RC keeper feedback | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/4363d5140e25f6e9ba60f4a613db424bc58d85bb/spec/bus_keeper.md) |
 
 ## Published cycle
 
-Added atomic runtime AHB-Lite address map updates after matrix drain, with mask overlap rejection, a bounded wait option and map version reporting.
+Added per-pad GPIO bus hold for resolved digital pins and calibrated RC pad models, with keeper state and current readback.
