@@ -3,8 +3,8 @@
 | Measure | Current progress |
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
-| VIPs represented in the milestone inventory below | 9 of 15 (60%) |
-| Implemented milestones in this inventory | 31 of 31 (100%) |
+| VIPs represented in the milestone inventory below | 10 of 15 (66.7%) |
+| Implemented milestones in this inventory | 32 of 32 (100%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -44,7 +44,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | SPI | Dual I/O continuous read with opcode omission and mode exit | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/33ba7dc4d1ee1c3c0efa89b637f47d5c2fa1f83a/spec/qpi_dual_io.md) |
 | AXI | AXI4-Lite manager, subordinate and passive roles with optional ordered ID reflection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/3b138ae60db49b3a13fbfe6a8bb5d15c1772fd4c/spec/axi4_lite.md) |
 | AXI | Full AXI burst-to-Lite conversion with address progression, width conversion and response aggregation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/3b138ae60db49b3a13fbfe6a8bb5d15c1772fd4c/spec/axi_to_lite.md) |
+| AHB-Lite | Shared same-clock bus with pin-only round-robin arbitration and routed data phases | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/996d8b052bac9db8fab6990a5080d02966d74a18/spec/shared_bus.md) |
 
 ## Published cycle
 
-Added AXI4-to-Lite burst conversion with FIXED, INCR and WRAP progression, width and lane mapping, independent request channels, and response aggregation.
+Added the AHB-Lite shared bus with pin-only manager connections and round-robin ownership at unlocked IDLE boundaries.
