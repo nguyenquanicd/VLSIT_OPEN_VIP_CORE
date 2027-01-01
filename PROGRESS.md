@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 57 of 57 (100%) |
+| Implemented milestones in this inventory | 58 of 59 (98.3%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -23,8 +23,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | HyperBus | Distributed refresh and CR1 timing selection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/7efe56b38830cf8bf6a90984487cd5efcece7df0/spec/refresh_windows.md) |
 | HyperBus | Active Clock Stop for reads and writes | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/7efe56b38830cf8bf6a90984487cd5efcece7df0/spec/active_clock_stop.md) |
 | HyperBus | 128 Mb stacked-device addressing and die-boundary segmentation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/7efe56b38830cf8bf6a90984487cd5efcece7df0/spec/hyperram128.md) |
-| USB 2.0 | Self-powered hub with unswitched VBUS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/797bf68708ed57624894eb0e5cf2b2eeb04cd6ee/spec/hub_unswitched_power.md) |
-| USB 2.0 | Set Hub Descriptor through EP0 | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/797bf68708ed57624894eb0e5cf2b2eeb04cd6ee/spec/hub_descriptor_update.md) |
+| USB 2.0 | Self-powered hub with unswitched VBUS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/88502c0d62d3cfa92ae11b5aa83140b2e09035c6/spec/hub_unswitched_power.md) |
+| USB 2.0 | Set Hub Descriptor through EP0 | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/88502c0d62d3cfa92ae11b5aa83140b2e09035c6/spec/hub_descriptor_update.md) |
 | I3C | Exchange timing CCCs in SDR and HDR-BT | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/743bd71918efd465d0aea012c5039739e238fec4/spec/exchange_timing_cccs.md) |
 | I3C | Async Mode 0 IBI timestamping | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/743bd71918efd465d0aea012c5039739e238fec4/spec/mode0_ibi.md) |
 | I3C | Multi-Lane preparation before controller handoff | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/743bd71918efd465d0aea012c5039739e238fec4/spec/handoff_lanes.md) |
@@ -57,7 +57,7 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | TL-UL | Independent-clock A and D transport between a requester, socket or target | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/806fc77d24862f1832460dc49074568618678530/spec/async_link.md) |
 | JTAG | BSDL KEEPER disable result in mapped TAP and generated resolved pad models | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/2993c327194cc8d4a6ad279d9709e4a755498441/spec/bsdl_keeper.md) |
 | JTAG | BSDL COMPLIANCE_PATTERNS decoding and pin-qualified TAP participation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/2993c327194cc8d4a6ad279d9709e4a755498441/spec/compliance_patterns.md) |
-| USB 2.0 | SYNCH_FRAME for isochronous endpoints across FS/HS, with passive observation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/797bf68708ed57624894eb0e5cf2b2eeb04cd6ee/spec/synch_frame.md) |
+| USB 2.0 | SYNCH_FRAME for isochronous endpoints across FS/HS, with passive observation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/88502c0d62d3cfa92ae11b5aa83140b2e09035c6/spec/synch_frame.md) |
 | SPI | Dedicated four-byte address read, program and erase commands with passive decoding | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/dedicated_4byte.md) |
 | SPI | SFDP 4BAIT capability discovery and four-byte erase opcode selection by sector map | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/sfdp_4bait.md) |
 | SPI | SFDP-driven dedicated four-byte Dual I/O and Quad I/O reads using BFPT mode and dummy timing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/sfdp_io_reads.md) |
@@ -70,7 +70,9 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | I2C / SMBus | Controller detection of a continuous SCL low interval and STOP recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/smbus_controller_clock_timeout.md) |
 | UART | RS-485 driver-enable lead, guard and responder turnaround | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/058c0a3af51721ff4bb1d21fed708ce9bb5565ed/spec/rs485_direction.md) |
 | UART | RS-485 driver enable across automatic and legacy controller transmit paths | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/058c0a3af51721ff4bb1d21fed708ce9bb5565ed/spec/rs485_direction.md) |
+| USB 2.0 | FS and HS responder profiles with Device Qualifier and Other-Speed Configuration descriptors | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/88502c0d62d3cfa92ae11b5aa83140b2e09035c6/spec/dual_speed_descriptors.md) |
+| USB 2.0 | Structured host discovery of Device Qualifier and Other-Speed Configurations | Open | [USB 2.0 Specification, Chapter 9](https://www.usb.org/document-library/usb-20-specification) |
 
 ## Published cycle
 
-Extended UART RS-485 direction timing to the automatic transmitter and legacy transfer paths, including fractional stops and timed BREAK.
+Added USB responder descriptor banks for full speed and high speed, with derived Device Qualifier and Other-Speed Configuration replies.
