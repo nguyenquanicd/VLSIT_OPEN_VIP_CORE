@@ -3,8 +3,8 @@
 | Measure | Current progress |
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
-| VIPs represented in the milestone inventory below | 13 of 15 (86.7%) |
-| Implemented milestones in this inventory | 35 of 35 (100%) |
+| VIPs represented in the milestone inventory below | 14 of 15 (93.3%) |
+| Implemented milestones in this inventory | 36 of 36 (100%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -48,7 +48,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | APB | APB5 physical address space routing with per-target masks and local rejection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/0c3cc8321097f1f616fab98c9c6ba0b71cab8480/spec/pas_routing.md) |
 | GPIO | Per-pad electrical calibration with mixed supplies, independent pull resistances and optional input hysteresis | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/411c139e39220a98ecdcb246c17cfb7880ed11a5/spec/pad_calibration.md) |
 | I2S | Explicit return windows with arbitrary offsets, responder playback and passive gap diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/blob/8362cbdf92aa4739ee7d517b1dc3f122eddb887d/spec/return_windows.md) |
+| TL-UL | Multi-host socket with source ID namespaces, round-robin arbitration and out-of-order reply routing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/8b0edde0cee082dd072d372c4a45a65d8aec8284/spec/host_socket.md) |
 
 ## Published cycle
 
-Added explicit return windows to shared I2S and TDM slots, including responder drive offsets and diagnostics for unallocated gaps.
+Added a TL-UL multi-host socket with round-robin request arbitration, out-of-order reply routing and optional USER check adjustment.
