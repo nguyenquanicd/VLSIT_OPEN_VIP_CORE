@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 38 of 38 (100%) |
+| Implemented milestones in this inventory | 39 of 40 (97.5%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -35,10 +35,10 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | CAN | CAN FD transmitter delay compensation with automatic measurement and manual delay | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/eeff01ed649fd06e9a834efa178e295dee4a137b/spec/transmitter_delay_compensation.md) |
 | CAN | Overload frame generation, reactive overload, and delimiter recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/eeff01ed649fd06e9a834efa178e295dee4a137b/spec/overload_restricted.md) |
 | CAN | Restricted operation with valid-frame ACK and suppressed frame/error/overload transmission | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/eeff01ed649fd06e9a834efa178e295dee4a137b/spec/overload_restricted.md) |
-| I2C | General Call software reset, address programming, and hardware controller payloads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9dd839ed3c3cd7b9771a3b291b26d825b2034efe/spec/reserved_address_services.md) |
-| I2C | Device ID selection and repeated-START read across controller, responder, and monitor | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9dd839ed3c3cd7b9771a3b291b26d825b2034efe/spec/reserved_address_services.md) |
-| I2C | Optional START byte preamble with released ninth bit and repeated START | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9dd839ed3c3cd7b9771a3b291b26d825b2034efe/spec/start_byte.md) |
-| I2C | Ultra Fast-mode push-pull controller, write-only target, and passive decoder | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9dd839ed3c3cd7b9771a3b291b26d825b2034efe/spec/ultra_fast_mode.md) |
+| I2C | General Call software reset, address programming, and hardware controller payloads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/2e05022d8d07589c36271afcf6dada5c71752af1/spec/reserved_address_services.md) |
+| I2C | Device ID selection and repeated-START read across controller, responder, and monitor | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/2e05022d8d07589c36271afcf6dada5c71752af1/spec/reserved_address_services.md) |
+| I2C | Optional START byte preamble with released ninth bit and repeated START | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/2e05022d8d07589c36271afcf6dada5c71752af1/spec/start_byte.md) |
+| I2C | Ultra Fast-mode push-pull controller, write-only target, and passive decoder | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/2e05022d8d07589c36271afcf6dada5c71752af1/spec/ultra_fast_mode.md) |
 | SPI | Standard SPI NOR Quad I/O continuous reads and burst wrap | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/33ba7dc4d1ee1c3c0efa89b637f47d5c2fa1f83a/spec/quad_io_continuous.md) |
 | SPI | QPI instruction transport, entry and exit, read parameters and wrapped reads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/33ba7dc4d1ee1c3c0efa89b637f47d5c2fa1f83a/spec/qpi_dual_io.md) |
 | SPI | Dual I/O continuous read with opcode omission and mode exit | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/33ba7dc4d1ee1c3c0efa89b637f47d5c2fa1f83a/spec/qpi_dual_io.md) |
@@ -51,7 +51,9 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | TL-UL | Multi-host socket with source ID namespaces, round-robin arbitration and out-of-order reply routing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/c7b4e9407ab2897384575e48976d13dff3ba566e/spec/host_socket.md) |
 | UART | Bounded multi-edge baud training with parity and stop pattern checks and retry | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/af2adb31c5dc90c37d71bd5cede64c487c307872/spec/edge_training.md) |
 | TL-UL | One-to-many address routing with independent target replies and local decode-error completion | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/c7b4e9407ab2897384575e48976d13dff3ba566e/spec/device_socket.md) |
+| I2C | Explicit bounded bus clear with pulse count, STOP and distinct SDA/SCL diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/2e05022d8d07589c36271afcf6dada5c71752af1/spec/bounded_bus_clear.md) |
+| I2C/SMBus | Clock-low timeout detection and automatic SMBus target interface recovery | Open | [SMBus 3.3.1 clock-low timeout requirements](https://smbus.org/specs/SMBus_3_3_1_20241020.pdf#page=17) |
 
 ## Published cycle
 
-Added one-to-many TL-UL routing with per-source response correlation, buffered reply arbitration and locally generated denied responses.
+Added bounded I2C bus recovery. Recorded the separate SMBus target clock-low timeout requirement.
