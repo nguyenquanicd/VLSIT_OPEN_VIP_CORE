@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 55 of 55 (100%) |
+| Implemented milestones in this inventory | 56 of 57 (98.2%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -49,7 +49,7 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | GPIO | Per-pad electrical calibration with mixed supplies, independent pull resistances and optional input hysteresis | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/411c139e39220a98ecdcb246c17cfb7880ed11a5/spec/pad_calibration.md) |
 | I2S | Explicit return windows with arbitrary offsets, responder playback and passive gap diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/blob/8362cbdf92aa4739ee7d517b1dc3f122eddb887d/spec/return_windows.md) |
 | TL-UL | Multi-host socket with source ID namespaces, round-robin arbitration and out-of-order reply routing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/806fc77d24862f1832460dc49074568618678530/spec/host_socket.md) |
-| UART | Bounded multi-edge baud training with parity and stop pattern checks and retry | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/af2adb31c5dc90c37d71bd5cede64c487c307872/spec/edge_training.md) |
+| UART | Bounded multi-edge baud training with parity and stop pattern checks and retry | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/6277ef83cf9b150e257e10d3adbb95564ff43e10/spec/edge_training.md) |
 | TL-UL | One-to-many address routing with independent target replies and local decode-error completion | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/806fc77d24862f1832460dc49074568618678530/spec/device_socket.md) |
 | I2C | Explicit bounded bus clear with pulse count, STOP and distinct SDA/SCL diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/bounded_bus_clear.md) |
 | I2C/SMBus | Clock-low timeout detection and automatic SMBus target interface recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/smbus_clock_timeout.md) |
@@ -68,7 +68,9 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | I2C / SMBus | Cumulative target-driven stretch budget across START, repeated START and STOP | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/smbus_stretch_limit.md) |
 | I2C / SMBus | Controller clock extension budget per byte | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/smbus_controller_stretch.md) |
 | I2C / SMBus | Controller detection of a continuous SCL low interval and STOP recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/smbus_controller_clock_timeout.md) |
+| UART | RS-485 driver-enable lead, guard and responder turnaround | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/6277ef83cf9b150e257e10d3adbb95564ff43e10/spec/rs485_direction.md) |
+| UART | RS-485 driver enable across automatic and legacy controller transmit paths | Open | [UART direction scope](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/6277ef83cf9b150e257e10d3adbb95564ff43e10/spec/rs485_direction.md) |
 
 ## Published cycle
 
-Added continuous SCL low detection and bounded STOP recovery to the SMBus controller.
+Added digital RS-485 driver-enable timing to UART character streams and responders. Recorded the automatic and legacy controller transmit paths as open.
