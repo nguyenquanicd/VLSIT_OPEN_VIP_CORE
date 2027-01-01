@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 48 of 48 (100%) |
+| Implemented milestones in this inventory | 49 of 50 (98%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -32,9 +32,9 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | JTAG | BSDL cell layout, distinct SAMPLE/PRELOAD, and shared controls in controller and responder | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/2993c327194cc8d4a6ad279d9709e4a755498441/spec/bsdl_tap_map.md) |
 | JTAG | INTEST core input stimulus, output capture and controlled single stepping | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/2993c327194cc8d4a6ad279d9709e4a755498441/spec/internal_test.md) |
 | JTAG | RUNBIST instruction, Run-Test/Idle execution and result scan | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/2993c327194cc8d4a6ad279d9709e4a755498441/spec/internal_test.md) |
-| CAN | CAN FD transmitter delay compensation with automatic measurement and manual delay | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/eeff01ed649fd06e9a834efa178e295dee4a137b/spec/transmitter_delay_compensation.md) |
-| CAN | Overload frame generation, reactive overload, and delimiter recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/eeff01ed649fd06e9a834efa178e295dee4a137b/spec/overload_restricted.md) |
-| CAN | Restricted operation with valid-frame ACK and suppressed frame/error/overload transmission | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/eeff01ed649fd06e9a834efa178e295dee4a137b/spec/overload_restricted.md) |
+| CAN | CAN FD transmitter delay compensation with automatic measurement and manual delay | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/36a04ccb52120583487bdb79f50a558d76f7cd4c/spec/transmitter_delay_compensation.md) |
+| CAN | Overload frame generation, reactive overload, and delimiter recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/36a04ccb52120583487bdb79f50a558d76f7cd4c/spec/overload_restricted.md) |
+| CAN | Restricted operation with valid-frame ACK and suppressed frame/error/overload transmission | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/36a04ccb52120583487bdb79f50a558d76f7cd4c/spec/overload_restricted.md) |
 | I2C | General Call software reset, address programming, and hardware controller payloads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9a54623d7eb7169810e4553af11bca368ffe5d60/spec/reserved_address_services.md) |
 | I2C | Device ID selection and repeated-START read across controller, responder, and monitor | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9a54623d7eb7169810e4553af11bca368ffe5d60/spec/reserved_address_services.md) |
 | I2C | Optional START byte preamble with released ninth bit and repeated START | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9a54623d7eb7169810e4553af11bca368ffe5d60/spec/start_byte.md) |
@@ -61,7 +61,9 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | SPI | Dedicated four-byte address read, program and erase commands with passive decoding | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/dedicated_4byte.md) |
 | SPI | SFDP 4BAIT capability discovery and four-byte erase opcode selection by sector map | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/sfdp_4bait.md) |
 | SPI | SFDP-driven dedicated four-byte Dual I/O and Quad I/O reads using BFPT mode and dummy timing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/sfdp_io_reads.md) |
+| CAN | Bosch non-ISO CAN FD framing for transmission, reception and passive decode | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/36a04ccb52120583487bdb79f50a558d76f7cd4c/spec/non_iso_fd.md) |
+| CAN | Persistent Bus Monitoring Mode with recessive-only output across active node services | Open | [Bosch CAN FD §3.3.1](https://pranav083.github.io/images/CAN_and_Debugging_Guide/can_fd_spec.pdf#page=22) |
 
 ## Published cycle
 
-Added SFDP-driven BCh and ECh reads with BFPT mode clocks and dummy timing on host, responder and monitor.
+Added Bosch non-ISO CAN FD framing and recorded persistent Bus Monitoring Mode as an open milestone.
