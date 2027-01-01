@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 46 of 47 (97.9%) |
+| Implemented milestones in this inventory | 47 of 48 (97.9%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -39,9 +39,9 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | I2C | Device ID selection and repeated-START read across controller, responder, and monitor | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9a54623d7eb7169810e4553af11bca368ffe5d60/spec/reserved_address_services.md) |
 | I2C | Optional START byte preamble with released ninth bit and repeated START | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9a54623d7eb7169810e4553af11bca368ffe5d60/spec/start_byte.md) |
 | I2C | Ultra Fast-mode push-pull controller, write-only target, and passive decoder | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9a54623d7eb7169810e4553af11bca368ffe5d60/spec/ultra_fast_mode.md) |
-| SPI | Standard SPI NOR Quad I/O continuous reads and burst wrap | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/c7633943e91f707f167129eb8a21342eabc4372b/spec/quad_io_continuous.md) |
-| SPI | QPI instruction transport, entry and exit, read parameters and wrapped reads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/c7633943e91f707f167129eb8a21342eabc4372b/spec/qpi_dual_io.md) |
-| SPI | Dual I/O continuous read with opcode omission and mode exit | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/c7633943e91f707f167129eb8a21342eabc4372b/spec/qpi_dual_io.md) |
+| SPI | Standard SPI NOR Quad I/O continuous reads and burst wrap | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/83b25d82c67e95cec26cb71cd4d69afa2f3b9d81/spec/quad_io_continuous.md) |
+| SPI | QPI instruction transport, entry and exit, read parameters and wrapped reads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/83b25d82c67e95cec26cb71cd4d69afa2f3b9d81/spec/qpi_dual_io.md) |
+| SPI | Dual I/O continuous read with opcode omission and mode exit | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/83b25d82c67e95cec26cb71cd4d69afa2f3b9d81/spec/qpi_dual_io.md) |
 | AXI | AXI4-Lite manager, subordinate and passive roles with optional ordered ID reflection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/3b138ae60db49b3a13fbfe6a8bb5d15c1772fd4c/spec/axi4_lite.md) |
 | AXI | Full AXI burst-to-Lite conversion with address progression, width conversion and response aggregation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/3b138ae60db49b3a13fbfe6a8bb5d15c1772fd4c/spec/axi_to_lite.md) |
 | AHB-Lite | Shared same-clock bus with pin-only round-robin arbitration and routed data phases | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/16f7a487833d7d360f6f5774d9c73eb054cd5640/spec/shared_bus.md) |
@@ -58,9 +58,10 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | JTAG | BSDL KEEPER disable result in mapped TAP and generated resolved pad models | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/2993c327194cc8d4a6ad279d9709e4a755498441/spec/bsdl_keeper.md) |
 | JTAG | BSDL COMPLIANCE_PATTERNS decoding and pin-qualified TAP participation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/2993c327194cc8d4a6ad279d9709e4a755498441/spec/compliance_patterns.md) |
 | USB 2.0 | SYNCH_FRAME for isochronous endpoints across FS/HS, with passive observation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/797bf68708ed57624894eb0e5cf2b2eeb04cd6ee/spec/synch_frame.md) |
-| SPI | Dedicated four-byte address read, program and erase commands with passive decoding | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/c7633943e91f707f167129eb8a21342eabc4372b/spec/dedicated_4byte.md) |
-| SPI | SFDP 4BAIT capability discovery and four-byte erase opcode selection by sector map | Open | [Linux SPI NOR SFDP 4BAIT decoder](https://github.com/torvalds/linux/blob/master/drivers/mtd/spi-nor/sfdp.c) |
+| SPI | Dedicated four-byte address read, program and erase commands with passive decoding | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/83b25d82c67e95cec26cb71cd4d69afa2f3b9d81/spec/dedicated_4byte.md) |
+| SPI | SFDP 4BAIT capability discovery and four-byte erase opcode selection by sector map | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/83b25d82c67e95cec26cb71cd4d69afa2f3b9d81/spec/sfdp_4bait.md) |
+| SPI | SFDP-driven dedicated four-byte Dual I/O and Quad I/O reads using BFPT mode and dummy timing | Open | [BFPT read timings and 4BAIT support bits](https://github.com/torvalds/linux/blob/master/drivers/mtd/spi-nor/sfdp.c) |
 
 ## Published cycle
 
-Added dedicated four-byte SPI NOR commands and recorded SFDP-driven four-byte opcode discovery as an open milestone.
+Added SFDP 4BAIT discovery and integrated dedicated erase-plan selection with original erase slots and sector masks. Recorded SFDP-driven Dual and Quad I/O reads as an open milestone.
