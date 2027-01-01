@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 104 of 104 (100%) |
+| Implemented milestones in this inventory | 105 of 105 (100%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -13,12 +13,12 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 
 | VIP | Milestone | Implementation | Evidence |
 | --- | --- | --- | --- |
-| AXI4-Stream | Per-byte TUSER padding, trimming and absent fields | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4f24fe7dc82b06d7f79e8492a9facc31987662a7/spec/user_width_matching.md) |
-| AXI4-Stream | Optional source signals and generated TLAST | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4f24fe7dc82b06d7f79e8492a9facc31987662a7/spec/optional_sidebands.md) |
-| AXI4-Stream | Independent TUSER widths on multicast switch ports | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4f24fe7dc82b06d7f79e8492a9facc31987662a7/spec/switch_user_widths.md) |
-| AXI4-Stream | Metadata-only repacking with and without source TKEEP | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4f24fe7dc82b06d7f79e8492a9facc31987662a7/spec/metadata_only.md) |
-| AXI4-Stream | Continuous_Packets profile with packet-only arbitration | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4f24fe7dc82b06d7f79e8492a9facc31987662a7/spec/continuous_packets.md) |
-| AXI4-Stream | Adapt streams for sinks without position-byte support | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4f24fe7dc82b06d7f79e8492a9facc31987662a7/spec/position_byte_conversion.md) |
+| AXI4-Stream | Per-byte TUSER padding, trimming and absent fields | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/62afe6e13695136335bef7edfcc020bb889e1c4b/spec/user_width_matching.md) |
+| AXI4-Stream | Optional source signals and generated TLAST | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/62afe6e13695136335bef7edfcc020bb889e1c4b/spec/optional_sidebands.md) |
+| AXI4-Stream | Independent TUSER widths on multicast switch ports | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/62afe6e13695136335bef7edfcc020bb889e1c4b/spec/switch_user_widths.md) |
+| AXI4-Stream | Metadata-only repacking with and without source TKEEP | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/62afe6e13695136335bef7edfcc020bb889e1c4b/spec/metadata_only.md) |
+| AXI4-Stream | Continuous_Packets profile with packet-only arbitration | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/62afe6e13695136335bef7edfcc020bb889e1c4b/spec/continuous_packets.md) |
+| AXI4-Stream | Adapt streams for sinks without position-byte support | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/62afe6e13695136335bef7edfcc020bb889e1c4b/spec/position_byte_conversion.md) |
 | HyperBus | Page and row boundary pauses on RWDS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5de22ca73778ebdd686ea5df21411616c2d442b6/spec/read_pauses.md) |
 | HyperBus | Distributed refresh and CR1 timing selection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5de22ca73778ebdd686ea5df21411616c2d442b6/spec/refresh_windows.md) |
 | HyperBus | Active Clock Stop for reads and writes | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5de22ca73778ebdd686ea5df21411616c2d442b6/spec/active_clock_stop.md) |
@@ -85,7 +85,7 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | JTAG | BSDL-defined read-only USERCODE, mixed-chain scanning and passive code extraction | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/9a42cc7acb1f2b995fa4c7033971b9b1836749cf/spec/usercode.md) |
 | I2S / TDM | Mid-frame BCLK gap detection, responder resynchronization and passive partial-frame reports | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/blob/a0a28c561bd550c3a81746cec7426c27e6bb8816/spec/bclk_gap_timeout.md) |
 | GPIO | Per-pad filtered edge and level IRQs with sticky state, masked delivery and event injection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/3ee2bddbaebbd31e556f0664d6ce136abca30d68/spec/interrupts.md) |
-| AXI4-Stream | Full-width output for sinks without TKEEP, with null compaction and TLAST folding | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4f24fe7dc82b06d7f79e8492a9facc31987662a7/spec/no_keep_output.md) |
+| AXI4-Stream | Full-width output for sinks without TKEEP, with null compaction and TLAST folding | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/62afe6e13695136335bef7edfcc020bb889e1c4b/spec/no_keep_output.md) |
 | CAN | Passive error delimiter and overload observation after nominal-rate violations | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/0c4f31b93100db493d2e00f85207953a91466884/spec/passive_error_spacing.md) |
 | CAN FD | Passive nominal-rate reacquisition after errors during the fast data phase | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/0c4f31b93100db493d2e00f85207953a91466884/spec/passive_error_spacing.md) |
 | JTAG | Derive mixed-chain DR widths from BSDL REGISTER_ACCESS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/9a42cc7acb1f2b995fa4c7033971b9b1836749cf/spec/tap_chain.md#bsdl-register-associations) |
@@ -117,7 +117,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | I2S / TDM | Continuous codec MCLK at a configured frame ratio with passive MCLK and BCLK edge counts | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/blob/a0a28c561bd550c3a81746cec7426c27e6bb8816/spec/codec_mclk.md) |
 | CAN / CAN FD | Extended four-phase wake detection in standby, latched RXD and bounded active wake pattern generation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/0c4f31b93100db493d2e00f85207953a91466884/spec/standby_wake.md#extended-wake-up-pattern) |
 | HyperBus | Stacked HyperRAM 128 Mb independent per-die refresh windows, CR1 timing and selected-die packet observations | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5de22ca73778ebdd686ea5df21411616c2d442b6/spec/hyperram128.md#per-die-refresh-windows) |
+| AXI4-Stream | Complete Continuous_Packets admission before routing with oversized, malformed and timed-out packet isolation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/62afe6e13695136335bef7edfcc020bb889e1c4b/spec/packet_guard.md) |
 
 ## Published cycle
 
-Added stacked HyperRAM per-die refresh schedules with independent CR1 timing, selected-die visibility and fixed two-times wire latency.
+Added bounded AXI4-Stream ingress packet buffering that admits only complete Continuous_Packets and isolates malformed, oversized and timed-out packets before switch arbitration.
