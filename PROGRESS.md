@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 59 of 59 (100%) |
+| Implemented milestones in this inventory | 60 of 61 (98.4%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -39,9 +39,9 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | I2C | Device ID selection and repeated-START read across controller, responder, and monitor | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/reserved_address_services.md) |
 | I2C | Optional START byte preamble with released ninth bit and repeated START | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/start_byte.md) |
 | I2C | Ultra Fast-mode push-pull controller, write-only target, and passive decoder | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/ultra_fast_mode.md) |
-| SPI | Standard SPI NOR Quad I/O continuous reads and burst wrap | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/quad_io_continuous.md) |
-| SPI | QPI instruction transport, entry and exit, read parameters and wrapped reads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/qpi_dual_io.md) |
-| SPI | Dual I/O continuous read with opcode omission and mode exit | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/qpi_dual_io.md) |
+| SPI | Standard SPI NOR Quad I/O continuous reads and burst wrap | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/fb41217652a92c8fdd0490fcd7a386702c612f8b/spec/quad_io_continuous.md) |
+| SPI | QPI instruction transport, entry and exit, read parameters and wrapped reads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/fb41217652a92c8fdd0490fcd7a386702c612f8b/spec/qpi_dual_io.md) |
+| SPI | Dual I/O continuous read with opcode omission and mode exit | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/fb41217652a92c8fdd0490fcd7a386702c612f8b/spec/qpi_dual_io.md) |
 | AXI | AXI4-Lite manager, subordinate and passive roles with optional ordered ID reflection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/1a7cb1b3114649ce9f3be4aed9f08dea0975711a/spec/axi4_lite.md) |
 | AXI | Full AXI burst-to-Lite conversion with address progression, width conversion and response aggregation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/1a7cb1b3114649ce9f3be4aed9f08dea0975711a/spec/axi_to_lite.md) |
 | AHB-Lite | Shared same-clock bus with pin-only round-robin arbitration and routed data phases | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/16f7a487833d7d360f6f5774d9c73eb054cd5640/spec/shared_bus.md) |
@@ -58,9 +58,9 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | JTAG | BSDL KEEPER disable result in mapped TAP and generated resolved pad models | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/2993c327194cc8d4a6ad279d9709e4a755498441/spec/bsdl_keeper.md) |
 | JTAG | BSDL COMPLIANCE_PATTERNS decoding and pin-qualified TAP participation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/2993c327194cc8d4a6ad279d9709e4a755498441/spec/compliance_patterns.md) |
 | USB 2.0 | SYNCH_FRAME for isochronous endpoints across FS/HS, with passive observation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/643330cfe436b4338b16f8d04f57712acafaa9c8/spec/synch_frame.md) |
-| SPI | Dedicated four-byte address read, program and erase commands with passive decoding | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/dedicated_4byte.md) |
-| SPI | SFDP 4BAIT capability discovery and four-byte erase opcode selection by sector map | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/sfdp_4bait.md) |
-| SPI | SFDP-driven dedicated four-byte Dual I/O and Quad I/O reads using BFPT mode and dummy timing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/sfdp_io_reads.md) |
+| SPI | Dedicated four-byte address read, program and erase commands with passive decoding | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/fb41217652a92c8fdd0490fcd7a386702c612f8b/spec/dedicated_4byte.md) |
+| SPI | SFDP 4BAIT capability discovery and four-byte erase opcode selection by sector map | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/fb41217652a92c8fdd0490fcd7a386702c612f8b/spec/sfdp_4bait.md) |
+| SPI | SFDP-driven dedicated four-byte Dual I/O and Quad I/O reads using BFPT mode and dummy timing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/fb41217652a92c8fdd0490fcd7a386702c612f8b/spec/sfdp_io_reads.md) |
 | CAN | Bosch non-ISO CAN FD framing for transmission, reception and passive decode | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/504312eb4ff055b52534cfbc3017003d99e1bccf/spec/non_iso_fd.md) |
 | CAN | Persistent Bus Monitoring Mode with recessive-only output across active node services | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/504312eb4ff055b52534cfbc3017003d99e1bccf/spec/bus_monitoring.md) |
 | AXI4 | Configurable aligned exclusive monitor granules and strobed interference | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/1a7cb1b3114649ce9f3be4aed9f08dea0975711a/spec/exclusive_granule.md) |
@@ -72,7 +72,9 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | UART | RS-485 driver enable across automatic and legacy controller transmit paths | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/058c0a3af51721ff4bb1d21fed708ce9bb5565ed/spec/rs485_direction.md) |
 | USB 2.0 | FS and HS responder profiles with Device Qualifier and Other-Speed Configuration descriptors | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/643330cfe436b4338b16f8d04f57712acafaa9c8/spec/dual_speed_descriptors.md) |
 | USB 2.0 | Structured host discovery of Device Qualifier and Other-Speed Configurations | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/643330cfe436b4338b16f8d04f57712acafaa9c8/spec/dual_speed_descriptors.md#host-discovery) |
+| SPI | SFDP-driven dedicated four-byte 1-4-4 Quad I/O page programming | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/fb41217652a92c8fdd0490fcd7a386702c612f8b/spec/sfdp_quad_program.md) |
+| SPI | BFPT-derived mode and wait clocks for dedicated Dual and Quad Output reads | Open | [Current 4BAIT command timing](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/fb41217652a92c8fdd0490fcd7a386702c612f8b/spec/sfdp_4bait.md) |
 
 ## Published cycle
 
-Added USB host and UVM discovery of Device Qualifier and Other-Speed Configuration descriptors without changing the active configuration.
+Added SFDP-gated SPI NOR Quad I/O Page Program for the controller, responder and passive monitor.
