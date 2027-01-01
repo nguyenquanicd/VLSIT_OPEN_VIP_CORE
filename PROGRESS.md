@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 103 of 103 (100%) |
+| Implemented milestones in this inventory | 104 of 104 (100%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -19,10 +19,10 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | AXI4-Stream | Metadata-only repacking with and without source TKEEP | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4f24fe7dc82b06d7f79e8492a9facc31987662a7/spec/metadata_only.md) |
 | AXI4-Stream | Continuous_Packets profile with packet-only arbitration | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4f24fe7dc82b06d7f79e8492a9facc31987662a7/spec/continuous_packets.md) |
 | AXI4-Stream | Adapt streams for sinks without position-byte support | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4f24fe7dc82b06d7f79e8492a9facc31987662a7/spec/position_byte_conversion.md) |
-| HyperBus | Page and row boundary pauses on RWDS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/read_pauses.md) |
-| HyperBus | Distributed refresh and CR1 timing selection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/refresh_windows.md) |
-| HyperBus | Active Clock Stop for reads and writes | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/active_clock_stop.md) |
-| HyperBus | 128 Mb stacked-device addressing and die-boundary segmentation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/hyperram128.md) |
+| HyperBus | Page and row boundary pauses on RWDS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5de22ca73778ebdd686ea5df21411616c2d442b6/spec/read_pauses.md) |
+| HyperBus | Distributed refresh and CR1 timing selection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5de22ca73778ebdd686ea5df21411616c2d442b6/spec/refresh_windows.md) |
+| HyperBus | Active Clock Stop for reads and writes | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5de22ca73778ebdd686ea5df21411616c2d442b6/spec/active_clock_stop.md) |
+| HyperBus | 128 Mb stacked-device addressing and die-boundary segmentation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5de22ca73778ebdd686ea5df21411616c2d442b6/spec/hyperram128.md) |
 | USB 2.0 | Self-powered hub with unswitched VBUS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/23065c7b16cdc978ad7936c106fb60cb5c983cec/spec/hub_unswitched_power.md) |
 | USB 2.0 | Set Hub Descriptor through EP0 | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/23065c7b16cdc978ad7936c106fb60cb5c983cec/spec/hub_descriptor_update.md) |
 | I3C | Exchange timing CCCs in SDR and HDR-BT | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/exchange_timing_cccs.md) |
@@ -80,8 +80,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | AHB-Lite | BE32 byte services, sparse storage, passive lanes and width conversion | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/198ae1a2d3ad1337ce764b0947ce275ca22f86f8/spec/be32_lanes.md) |
 | AHB-Lite | BE32-aware register adapter and passive register prediction | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/198ae1a2d3ad1337ce764b0947ce275ca22f86f8/spec/be32_lanes.md) |
 | TL-UL | D handshake source lifetime, malformed duplicate ordering and zero-latency response pairing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/04fcfa133932211cbc0800785f8e3933a382dc3e/spec/source_pool.md) |
-| HyperBus | Single-die HyperRAM Hybrid Sleep, retained data and CS wake timing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/hybrid_sleep.md) |
-| HyperBus | HyperRAM CR1 partial-array refresh selection and retention behavior | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/partial_array_refresh.md) |
+| HyperBus | Single-die HyperRAM Hybrid Sleep, retained data and CS wake timing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5de22ca73778ebdd686ea5df21411616c2d442b6/spec/hybrid_sleep.md) |
+| HyperBus | HyperRAM CR1 partial-array refresh selection and retention behavior | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5de22ca73778ebdd686ea5df21411616c2d442b6/spec/partial_array_refresh.md) |
 | JTAG | BSDL-defined read-only USERCODE, mixed-chain scanning and passive code extraction | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/9a42cc7acb1f2b995fa4c7033971b9b1836749cf/spec/usercode.md) |
 | I2S / TDM | Mid-frame BCLK gap detection, responder resynchronization and passive partial-frame reports | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/blob/a0a28c561bd550c3a81746cec7426c27e6bb8816/spec/bclk_gap_timeout.md) |
 | GPIO | Per-pad filtered edge and level IRQs with sticky state, masked delivery and event injection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/3ee2bddbaebbd31e556f0664d6ce136abca30d68/spec/interrupts.md) |
@@ -116,7 +116,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | SPI | NOR Quad Enable status with volatile and nonvolatile writes, Quad opcode gating and checked QPI entry | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/d16b4058ce57156066b2928baf6a938b0a4a722e/spec/quad_status.md) |
 | I2S / TDM | Continuous codec MCLK at a configured frame ratio with passive MCLK and BCLK edge counts | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/blob/a0a28c561bd550c3a81746cec7426c27e6bb8816/spec/codec_mclk.md) |
 | CAN / CAN FD | Extended four-phase wake detection in standby, latched RXD and bounded active wake pattern generation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/0c4f31b93100db493d2e00f85207953a91466884/spec/standby_wake.md#extended-wake-up-pattern) |
+| HyperBus | Stacked HyperRAM 128 Mb independent per-die refresh windows, CR1 timing and selected-die packet observations | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5de22ca73778ebdd686ea5df21411616c2d442b6/spec/hyperram128.md#per-die-refresh-windows) |
 
 ## Published cycle
 
-Added extended CAN wake-up detection across all four phases, optional latched RXD and a reference-clock-timed wake stimulus source.
+Added stacked HyperRAM per-die refresh schedules with independent CR1 timing, selected-die visibility and fixed two-times wire latency.
