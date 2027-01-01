@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 88 of 88 (100%) |
+| Implemented milestones in this inventory | 91 of 91 (100%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -42,8 +42,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | SPI | Standard SPI NOR Quad I/O continuous reads and burst wrap | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/f4a2ffa103d714fdef0a289aec23d67abab120ad/spec/quad_io_continuous.md) |
 | SPI | QPI instruction transport, entry and exit, read parameters and wrapped reads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/f4a2ffa103d714fdef0a289aec23d67abab120ad/spec/qpi_dual_io.md) |
 | SPI | Dual I/O continuous read with opcode omission and mode exit | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/f4a2ffa103d714fdef0a289aec23d67abab120ad/spec/qpi_dual_io.md) |
-| AXI | AXI4-Lite manager, subordinate and passive roles with optional ordered ID reflection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/1a7cb1b3114649ce9f3be4aed9f08dea0975711a/spec/axi4_lite.md) |
-| AXI | Full AXI burst-to-Lite conversion with address progression, width conversion and response aggregation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/1a7cb1b3114649ce9f3be4aed9f08dea0975711a/spec/axi_to_lite.md) |
+| AXI | AXI4-Lite manager, subordinate and passive roles with optional ordered ID reflection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/135d1e1c017d7cc5223366bcd6ca78ce073e922f/spec/axi4_lite.md) |
+| AXI | Full AXI burst-to-Lite conversion with address progression, width conversion and response aggregation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/135d1e1c017d7cc5223366bcd6ca78ce073e922f/spec/axi_to_lite.md) |
 | AHB-Lite | Shared same-clock bus with pin-only round-robin arbitration and routed data phases | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/198ae1a2d3ad1337ce764b0947ce275ca22f86f8/spec/shared_bus.md) |
 | APB | APB5 physical address space routing with per-target masks and local rejection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/669fd1cbe4a4c847d30874cf99bf42e446395076/spec/pas_routing.md) |
 | GPIO | Per-pad electrical calibration with mixed supplies, independent pull resistances and optional input hysteresis | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/3ee2bddbaebbd31e556f0664d6ce136abca30d68/spec/pad_calibration.md) |
@@ -63,8 +63,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | SPI | SFDP-driven dedicated four-byte Dual I/O and Quad I/O reads using BFPT mode and dummy timing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/f4a2ffa103d714fdef0a289aec23d67abab120ad/spec/sfdp_io_reads.md) |
 | CAN | Bosch non-ISO CAN FD framing for transmission, reception and passive decode | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/4e84529f9cd06ef5cb03da35945d4996712af5c1/spec/non_iso_fd.md) |
 | CAN | Persistent Bus Monitoring Mode with recessive-only output across active node services | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/4e84529f9cd06ef5cb03da35945d4996712af5c1/spec/bus_monitoring.md) |
-| AXI4 | Configurable aligned exclusive monitor granules and strobed interference | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/1a7cb1b3114649ce9f3be4aed9f08dea0975711a/spec/exclusive_granule.md) |
-| AXI4 | Per-region exclusive monitor availability and OKAY fallback | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/1a7cb1b3114649ce9f3be4aed9f08dea0975711a/spec/mixed_regions.md#exclusive-monitor-support) |
+| AXI4 | Configurable aligned exclusive monitor granules and strobed interference | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/135d1e1c017d7cc5223366bcd6ca78ce073e922f/spec/exclusive_granule.md) |
+| AXI4 | Per-region exclusive monitor availability and OKAY fallback | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/135d1e1c017d7cc5223366bcd6ca78ce073e922f/spec/mixed_regions.md#exclusive-monitor-support) |
 | I2C / SMBus | Cumulative target-driven stretch budget across START, repeated START and STOP | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/smbus_stretch_limit.md) |
 | I2C / SMBus | Controller clock extension budget per byte | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/smbus_controller_stretch.md) |
 | I2C / SMBus | Controller detection of a continuous SCL low interval and STOP recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/smbus_controller_clock_timeout.md) |
@@ -101,7 +101,10 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | USB20 | Low-Speed downstream LPM and low-speed entry retry timing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/23065c7b16cdc978ad7936c106fb60cb5c983cec/spec/lpm.md#low-speed-lpm) |
 | USB20 | BESL capability timing for LPM host, hub and device | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/23065c7b16cdc978ad7936c106fb60cb5c983cec/spec/lpm.md#besl-capability-and-resume-timing) |
 | USB20 | Upstream hub L1 state and multi-hop remote-wake propagation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/23065c7b16cdc978ad7936c106fb60cb5c983cec/spec/lpm.md#upstream-hub-l1-and-cascaded-wake) |
+| AXI | Full AXI4 channel crossing with per-channel buffering, IDs, LAST and USER | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/135d1e1c017d7cc5223366bcd6ca78ce073e922f/spec/async_link.md) |
+| AXI | AXI4-Lite five-channel crossing with independent address and write data | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/135d1e1c017d7cc5223366bcd6ca78ce073e922f/spec/async_link.md) |
+| AXI | Full AXI4 burst conversion to an independently clocked AXI4-Lite endpoint | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/135d1e1c017d7cc5223366bcd6ca78ce073e922f/spec/async_link.md#asynchronous-axi4-to-axi4-lite-conversion) |
 
 ## Published cycle
 
-Added USB hub upstream L1 admission and cascaded remote wake on the originating path. The LPM request, monitor and responder enforce the zero-endpoint rule from the errata.
+Added independent-clock links for AXI4 and AXI4-Lite and an asynchronous wrapper for the existing AXI4 burst-to-Lite converter.
