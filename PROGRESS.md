@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 53 of 54 (98.1%) |
+| Implemented milestones in this inventory | 54 of 55 (98.2%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -35,10 +35,10 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | CAN | CAN FD transmitter delay compensation with automatic measurement and manual delay | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/504312eb4ff055b52534cfbc3017003d99e1bccf/spec/transmitter_delay_compensation.md) |
 | CAN | Overload frame generation, reactive overload, and delimiter recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/504312eb4ff055b52534cfbc3017003d99e1bccf/spec/overload_restricted.md) |
 | CAN | Restricted operation with valid-frame ACK and suppressed frame/error/overload transmission | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/504312eb4ff055b52534cfbc3017003d99e1bccf/spec/overload_restricted.md) |
-| I2C | General Call software reset, address programming, and hardware controller payloads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/99c3db35c41174f4b31e6ac496ad0b5c460c3f94/spec/reserved_address_services.md) |
-| I2C | Device ID selection and repeated-START read across controller, responder, and monitor | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/99c3db35c41174f4b31e6ac496ad0b5c460c3f94/spec/reserved_address_services.md) |
-| I2C | Optional START byte preamble with released ninth bit and repeated START | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/99c3db35c41174f4b31e6ac496ad0b5c460c3f94/spec/start_byte.md) |
-| I2C | Ultra Fast-mode push-pull controller, write-only target, and passive decoder | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/99c3db35c41174f4b31e6ac496ad0b5c460c3f94/spec/ultra_fast_mode.md) |
+| I2C | General Call software reset, address programming, and hardware controller payloads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e7f9c17f4d1ad36ad54a8c75033f9063dd48d505/spec/reserved_address_services.md) |
+| I2C | Device ID selection and repeated-START read across controller, responder, and monitor | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e7f9c17f4d1ad36ad54a8c75033f9063dd48d505/spec/reserved_address_services.md) |
+| I2C | Optional START byte preamble with released ninth bit and repeated START | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e7f9c17f4d1ad36ad54a8c75033f9063dd48d505/spec/start_byte.md) |
+| I2C | Ultra Fast-mode push-pull controller, write-only target, and passive decoder | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e7f9c17f4d1ad36ad54a8c75033f9063dd48d505/spec/ultra_fast_mode.md) |
 | SPI | Standard SPI NOR Quad I/O continuous reads and burst wrap | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/quad_io_continuous.md) |
 | SPI | QPI instruction transport, entry and exit, read parameters and wrapped reads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/qpi_dual_io.md) |
 | SPI | Dual I/O continuous read with opcode omission and mode exit | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/0a629614296ffdcc631478f47e799f12bc2f3858/spec/qpi_dual_io.md) |
@@ -51,8 +51,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | TL-UL | Multi-host socket with source ID namespaces, round-robin arbitration and out-of-order reply routing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/806fc77d24862f1832460dc49074568618678530/spec/host_socket.md) |
 | UART | Bounded multi-edge baud training with parity and stop pattern checks and retry | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/af2adb31c5dc90c37d71bd5cede64c487c307872/spec/edge_training.md) |
 | TL-UL | One-to-many address routing with independent target replies and local decode-error completion | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/806fc77d24862f1832460dc49074568618678530/spec/device_socket.md) |
-| I2C | Explicit bounded bus clear with pulse count, STOP and distinct SDA/SCL diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/99c3db35c41174f4b31e6ac496ad0b5c460c3f94/spec/bounded_bus_clear.md) |
-| I2C/SMBus | Clock-low timeout detection and automatic SMBus target interface recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/99c3db35c41174f4b31e6ac496ad0b5c460c3f94/spec/smbus_clock_timeout.md) |
+| I2C | Explicit bounded bus clear with pulse count, STOP and distinct SDA/SCL diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e7f9c17f4d1ad36ad54a8c75033f9063dd48d505/spec/bounded_bus_clear.md) |
+| I2C/SMBus | Clock-low timeout detection and automatic SMBus target interface recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e7f9c17f4d1ad36ad54a8c75033f9063dd48d505/spec/smbus_clock_timeout.md) |
 | AHB-Lite | Multi-layer routing with concurrent access to independent targets and per-target arbitration | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/16f7a487833d7d360f6f5774d9c73eb054cd5640/spec/multi_layer.md) |
 | TL-UL | Independent-clock A and D transport between a requester, socket or target | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/806fc77d24862f1832460dc49074568618678530/spec/async_link.md) |
 | JTAG | BSDL KEEPER disable result in mapped TAP and generated resolved pad models | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/2993c327194cc8d4a6ad279d9709e4a755498441/spec/bsdl_keeper.md) |
@@ -65,9 +65,10 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | CAN | Persistent Bus Monitoring Mode with recessive-only output across active node services | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/504312eb4ff055b52534cfbc3017003d99e1bccf/spec/bus_monitoring.md) |
 | AXI4 | Configurable aligned exclusive monitor granules and strobed interference | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/1a7cb1b3114649ce9f3be4aed9f08dea0975711a/spec/exclusive_granule.md) |
 | AXI4 | Per-region exclusive monitor availability and OKAY fallback | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/1a7cb1b3114649ce9f3be4aed9f08dea0975711a/spec/mixed_regions.md#exclusive-monitor-support) |
-| I2C / SMBus | Cumulative target-driven stretch budget across START, repeated START and STOP | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/99c3db35c41174f4b31e6ac496ad0b5c460c3f94/spec/smbus_stretch_limit.md) |
-| I2C / SMBus | Controller clock extension budget per byte | Open | [SMBus 3.3.1 Table 2, Note 6](https://smbus.org/specs/SMBus_3_3_1_20241020.pdf#page=20) |
+| I2C / SMBus | Cumulative target-driven stretch budget across START, repeated START and STOP | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e7f9c17f4d1ad36ad54a8c75033f9063dd48d505/spec/smbus_stretch_limit.md) |
+| I2C / SMBus | Controller clock extension budget per byte | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e7f9c17f4d1ad36ad54a8c75033f9063dd48d505/spec/smbus_controller_stretch.md) |
+| I2C / SMBus | Controller detection of a continuous SCL low interval and STOP recovery | Open | [SMBus 3.3.1 Table 2, Note 3 and §4.2.3](https://smbus.org/specs/SMBus_3_3_1_20241020.pdf#page=20) |
 
 ## Published cycle
 
-Added cumulative target-driven SMBus stretch accounting across complete messages. Recorded the independent per-byte controller limit as open.
+Added a per-byte cap for scheduled SMBus controller clock extension. Recorded controller detection of a continuous SCL low interval and STOP recovery as open.
