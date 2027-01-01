@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 68 of 69 (98.6%) |
+| Implemented milestones in this inventory | 69 of 69 (100%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -19,10 +19,10 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | AXI4-Stream | Metadata-only repacking with and without source TKEEP | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/10c07fb979ac43beba30ad29e6f98cf74bf17697/spec/metadata_only.md) |
 | AXI4-Stream | Continuous_Packets profile with packet-only arbitration | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/10c07fb979ac43beba30ad29e6f98cf74bf17697/spec/continuous_packets.md) |
 | AXI4-Stream | Adapt streams for sinks without position-byte support | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/10c07fb979ac43beba30ad29e6f98cf74bf17697/spec/position_byte_conversion.md) |
-| HyperBus | Page and row boundary pauses on RWDS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/b37e9169a2797ad6cded5ffb78f47bee14fd1bd5/spec/read_pauses.md) |
-| HyperBus | Distributed refresh and CR1 timing selection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/b37e9169a2797ad6cded5ffb78f47bee14fd1bd5/spec/refresh_windows.md) |
-| HyperBus | Active Clock Stop for reads and writes | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/b37e9169a2797ad6cded5ffb78f47bee14fd1bd5/spec/active_clock_stop.md) |
-| HyperBus | 128 Mb stacked-device addressing and die-boundary segmentation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/b37e9169a2797ad6cded5ffb78f47bee14fd1bd5/spec/hyperram128.md) |
+| HyperBus | Page and row boundary pauses on RWDS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/read_pauses.md) |
+| HyperBus | Distributed refresh and CR1 timing selection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/refresh_windows.md) |
+| HyperBus | Active Clock Stop for reads and writes | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/active_clock_stop.md) |
+| HyperBus | 128 Mb stacked-device addressing and die-boundary segmentation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/hyperram128.md) |
 | USB 2.0 | Self-powered hub with unswitched VBUS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/643330cfe436b4338b16f8d04f57712acafaa9c8/spec/hub_unswitched_power.md) |
 | USB 2.0 | Set Hub Descriptor through EP0 | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/643330cfe436b4338b16f8d04f57712acafaa9c8/spec/hub_descriptor_update.md) |
 | I3C | Exchange timing CCCs in SDR and HDR-BT | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/exchange_timing_cccs.md) |
@@ -80,9 +80,9 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | AHB-Lite | BE32 byte services, sparse storage, passive lanes and width conversion | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/198ae1a2d3ad1337ce764b0947ce275ca22f86f8/spec/be32_lanes.md) |
 | AHB-Lite | BE32-aware register adapter and passive register prediction | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/198ae1a2d3ad1337ce764b0947ce275ca22f86f8/spec/be32_lanes.md) |
 | TL-UL | D handshake source lifetime, malformed duplicate ordering and zero-latency response pairing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/04fcfa133932211cbc0800785f8e3933a382dc3e/spec/source_pool.md) |
-| HyperBus | Single-die HyperRAM Hybrid Sleep, retained data and CS wake timing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/b37e9169a2797ad6cded5ffb78f47bee14fd1bd5/spec/hybrid_sleep.md) |
-| HyperBus | HyperRAM CR1 partial-array refresh selection and retention behavior | Open | [Infineon CR1 register fields](https://www.infineon.com/dgdl/Infineon-S27KL0642_S27KS0642_3.0_V_1.8_V_64_Mb_%288_MB%29_HyperRAM_Self-Refresh_DRAM-DataSheet-v08_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ee8a1c47164#page=27) |
+| HyperBus | Single-die HyperRAM Hybrid Sleep, retained data and CS wake timing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/hybrid_sleep.md) |
+| HyperBus | HyperRAM CR1 partial-array refresh selection and retention behavior | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/partial_array_refresh.md) |
 
 ## Published cycle
 
-Added single-die HyperRAM Hybrid Sleep with CR1 entry, retained data and CS wake qualification. Recorded partial-array refresh as open.
+Added partial-array refresh region selection, refresh row scheduling and deterministic retention for excluded single-die HyperRAM partitions.
