@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 110 of 110 (100%) |
+| Implemented milestones in this inventory | 111 of 111 (100%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -45,7 +45,7 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | AXI | AXI4-Lite manager, subordinate and passive roles with optional ordered ID reflection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/74d8b0ab6ebdb342a9ab2a6ef12bc848af9f20cc/spec/axi4_lite.md) |
 | AXI | Full AXI burst-to-Lite conversion with address progression, width conversion and response aggregation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/74d8b0ab6ebdb342a9ab2a6ef12bc848af9f20cc/spec/axi_to_lite.md) |
 | AHB-Lite | Shared same-clock bus with pin-only round-robin arbitration and routed data phases | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/a0aabe813c8f88ac7e1b0416af916684360c85de/spec/shared_bus.md) |
-| APB | APB5 physical address space routing with per-target masks and local rejection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/669fd1cbe4a4c847d30874cf99bf42e446395076/spec/pas_routing.md) |
+| APB | APB5 physical address space routing with per-target masks and local rejection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/1dcbe5737e63b4e98efdc184586c146c9866652b/spec/pas_routing.md) |
 | GPIO | Per-pad electrical calibration with mixed supplies, independent pull resistances and optional input hysteresis | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/4363d5140e25f6e9ba60f4a613db424bc58d85bb/spec/pad_calibration.md) |
 | I2S | Explicit return windows with arbitrary offsets, responder playback and passive gap diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/blob/a0a28c561bd550c3a81746cec7426c27e6bb8816/spec/return_windows.md) |
 | TL-UL | Multi-host socket with source ID namespaces, round-robin arbitration and out-of-order reply routing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/04fcfa133932211cbc0800785f8e3933a382dc3e/spec/host_socket.md) |
@@ -74,8 +74,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | USB 2.0 | Structured host discovery of Device Qualifier and Other-Speed Configurations | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/23065c7b16cdc978ad7936c106fb60cb5c983cec/spec/dual_speed_descriptors.md#host-discovery) |
 | SPI | SFDP-driven dedicated four-byte 1-4-4 Quad I/O page programming | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/d16b4058ce57156066b2928baf6a938b0a4a722e/spec/sfdp_quad_program.md) |
 | SPI | BFPT-derived mode and wait clocks for dedicated Dual and Quad Output reads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/d16b4058ce57156066b2928baf6a938b0a4a722e/spec/sfdp_io_reads.md) |
-| APB5 | Address- and PAS-routed PWAKEUP with requester lead, tail and matched parity | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/669fd1cbe4a4c847d30874cf99bf42e446395076/spec/wake_routing.md) |
-| APB5 | Completer startup that requires PWAKEUP before asserting PREADY | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/669fd1cbe4a4c847d30874cf99bf42e446395076/spec/wake_routing.md#completer-startup-that-requires-wake) |
+| APB5 | Address- and PAS-routed PWAKEUP with requester lead, tail and matched parity | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/1dcbe5737e63b4e98efdc184586c146c9866652b/spec/wake_routing.md) |
+| APB5 | Completer startup that requires PWAKEUP before asserting PREADY | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/1dcbe5737e63b4e98efdc184586c146c9866652b/spec/wake_routing.md#completer-startup-that-requires-wake) |
 | I3C | SDR SETAASA for known static-address targets with grouped identity confirmation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/setaasa.md) |
 | AHB-Lite | BE32 byte services, sparse storage, passive lanes and width conversion | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/a0aabe813c8f88ac7e1b0416af916684360c85de/spec/be32_lanes.md) |
 | AHB-Lite | BE32-aware register adapter and passive register prediction | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/a0aabe813c8f88ac7e1b0416af916684360c85de/spec/be32_lanes.md) |
@@ -123,7 +123,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | AHB-Lite | Atomic matrix address remap after transfer drain, locked sequence release and window validation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/a0aabe813c8f88ac7e1b0416af916684360c85de/spec/map_update.md) |
 | GPIO | Per-pad bus hold with resolved weak digital drive and calibrated RC keeper feedback | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/4363d5140e25f6e9ba60f4a613db424bc58d85bb/spec/bus_keeper.md) |
 | UART | Modem sideband status and delta interrupts with serial and modem-control loopback | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/6c293687d157968af21b2678643933c4e0ee29b6/spec/modem_status.md) |
+| APB | APB5 crossing between independent PCLK domains with USER, PAS, parity transport and advance wake | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/1dcbe5737e63b4e98efdc184586c146c9866652b/spec/async_link.md) |
 
 ## Published cycle
 
-Added UART modem-status snapshots, synchronized modem inputs, change interrupts, and local data and modem-control loopback.
+Added an APB5 asynchronous simulation link with independent PCLK domains, request and response parity transport, and an advance wake request for a clock-gated completer.
