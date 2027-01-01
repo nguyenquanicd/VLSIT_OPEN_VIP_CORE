@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 4 of 15 (26.7%) |
-| Implemented milestones in this inventory | 14 of 16 (87.5%) |
+| Implemented milestones in this inventory | 15 of 16 (93.8%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -25,11 +25,11 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | HyperBus | 128 Mb stacked-device addressing and die-boundary segmentation | Open | [Specification](https://www.infineon.com/assets/row/public/documents/10/49/infineon-s27kl0641-s27ks0641-s70kl1281-s70ks1281-3.0-v-1.8-v-64-mb-8-mb-128-mb-16-mb-hyperram-self-refresh-dram-datasheet-en.pdf#page=18) |
 | USB 2.0 | Self-powered hub with unswitched VBUS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/b9b0f55b08948f4a7bb3f44870cf2e2d8f8ee1c4/spec/hub_unswitched_power.md) |
 | USB 2.0 | Set Hub Descriptor through EP0 | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/b9b0f55b08948f4a7bb3f44870cf2e2d8f8ee1c4/spec/hub_descriptor_update.md) |
-| I3C | Exchange timing CCCs in SDR and HDR-BT | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/1ae7fa4b5fcf1ccb6317c4b88eb7a1defa34be7f/spec/exchange_timing_cccs.md) |
-| I3C | Async Mode 0 IBI timestamping | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/1ae7fa4b5fcf1ccb6317c4b88eb7a1defa34be7f/spec/mode0_ibi.md) |
-| I3C | Multi-Lane preparation before controller handoff | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/1ae7fa4b5fcf1ccb6317c4b88eb7a1defa34be7f/spec/handoff_lanes.md) |
-| I3C | SDR MLANE GET connectivity signaling on additional SDA lanes | Open | [Specification](https://www.unibog.com/pdfs/resources/MIPI-I3C-Basic-Specification-v1-2-public-edition.pdf#page=418) |
+| I3C | Exchange timing CCCs in SDR and HDR-BT | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/743bd71918efd465d0aea012c5039739e238fec4/spec/exchange_timing_cccs.md) |
+| I3C | Async Mode 0 IBI timestamping | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/743bd71918efd465d0aea012c5039739e238fec4/spec/mode0_ibi.md) |
+| I3C | Multi-Lane preparation before controller handoff | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/743bd71918efd465d0aea012c5039739e238fec4/spec/handoff_lanes.md) |
+| I3C | SDR MLANE GET connectivity signaling on additional SDA lanes | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/743bd71918efd465d0aea012c5039739e238fec4/spec/mlane_sdr_connectivity.md) |
 
 ## Published cycle
 
-Added position-byte conversion at AXI4-Stream receivers using the width adapters, the offline converter and per-port switch outputs.
+Added SDR MLANE GET signaling and sampling on additional SDA lanes, including optional connectivity checks ahead of individual and group configuration.
