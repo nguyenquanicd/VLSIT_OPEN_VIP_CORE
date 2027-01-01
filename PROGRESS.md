@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 40 of 41 (97.6%) |
+| Implemented milestones in this inventory | 41 of 42 (97.6%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -44,7 +44,7 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | SPI | Dual I/O continuous read with opcode omission and mode exit | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/33ba7dc4d1ee1c3c0efa89b637f47d5c2fa1f83a/spec/qpi_dual_io.md) |
 | AXI | AXI4-Lite manager, subordinate and passive roles with optional ordered ID reflection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/3b138ae60db49b3a13fbfe6a8bb5d15c1772fd4c/spec/axi4_lite.md) |
 | AXI | Full AXI burst-to-Lite conversion with address progression, width conversion and response aggregation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/3b138ae60db49b3a13fbfe6a8bb5d15c1772fd4c/spec/axi_to_lite.md) |
-| AHB-Lite | Shared same-clock bus with pin-only round-robin arbitration and routed data phases | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/996d8b052bac9db8fab6990a5080d02966d74a18/spec/shared_bus.md) |
+| AHB-Lite | Shared same-clock bus with pin-only round-robin arbitration and routed data phases | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/16f7a487833d7d360f6f5774d9c73eb054cd5640/spec/shared_bus.md) |
 | APB | APB5 physical address space routing with per-target masks and local rejection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/0c3cc8321097f1f616fab98c9c6ba0b71cab8480/spec/pas_routing.md) |
 | GPIO | Per-pad electrical calibration with mixed supplies, independent pull resistances and optional input hysteresis | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/411c139e39220a98ecdcb246c17cfb7880ed11a5/spec/pad_calibration.md) |
 | I2S | Explicit return windows with arbitrary offsets, responder playback and passive gap diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/blob/8362cbdf92aa4739ee7d517b1dc3f122eddb887d/spec/return_windows.md) |
@@ -53,8 +53,9 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | TL-UL | One-to-many address routing with independent target replies and local decode-error completion | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/c7b4e9407ab2897384575e48976d13dff3ba566e/spec/device_socket.md) |
 | I2C | Explicit bounded bus clear with pulse count, STOP and distinct SDA/SCL diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9a54623d7eb7169810e4553af11bca368ffe5d60/spec/bounded_bus_clear.md) |
 | I2C/SMBus | Clock-low timeout detection and automatic SMBus target interface recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/9a54623d7eb7169810e4553af11bca368ffe5d60/spec/smbus_clock_timeout.md) |
-| AHB-Lite | Multi-layer routing with concurrent access to independent targets and per-target arbitration | Open | [Arm IHI 0033A §1.3](https://documentation-service.arm.com/static/64258237314e245d086bc8c6#page=22) |
+| AHB-Lite | Multi-layer routing with concurrent access to independent targets and per-target arbitration | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/16f7a487833d7d360f6f5774d9c73eb054cd5640/spec/multi_layer.md) |
+| TL-UL | Independent-clock A and D transport between a requester, socket or target | Open | [TL-UL asynchronous FIFO profile](https://opentitan.org/book/hw/ip/tlul/#tlul_fifo_async) |
 
 ## Published cycle
 
-Added SMBus target recovery on continuous SCL-low timeout and recorded concurrent multi-layer AHB-Lite access as an open milestone.
+Added independent AHB-Lite target layers and recorded asynchronous TL-UL transport as an open milestone.
