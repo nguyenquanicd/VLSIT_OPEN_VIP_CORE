@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 75 of 75 (100%) |
+| Implemented milestones in this inventory | 76 of 78 (97.4%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -29,9 +29,9 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | I3C | Async Mode 0 IBI timestamping | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/mode0_ibi.md) |
 | I3C | Multi-Lane preparation before controller handoff | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/handoff_lanes.md) |
 | I3C | SDR MLANE GET connectivity signaling on additional SDA lanes | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/mlane_sdr_connectivity.md) |
-| JTAG | BSDL cell layout, distinct SAMPLE/PRELOAD, and shared controls in controller and responder | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/ff69256c80c2767b6ba98cf48ae17cfde60e2f7d/spec/bsdl_tap_map.md) |
-| JTAG | INTEST core input stimulus, output capture and controlled single stepping | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/ff69256c80c2767b6ba98cf48ae17cfde60e2f7d/spec/internal_test.md) |
-| JTAG | RUNBIST instruction, Run-Test/Idle execution and result scan | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/ff69256c80c2767b6ba98cf48ae17cfde60e2f7d/spec/internal_test.md) |
+| JTAG | BSDL cell layout, distinct SAMPLE/PRELOAD, and shared controls in controller and responder | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/776b01ed739c52dc2cbf653abfdd6f59350cd812/spec/bsdl_tap_map.md) |
+| JTAG | INTEST core input stimulus, output capture and controlled single stepping | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/776b01ed739c52dc2cbf653abfdd6f59350cd812/spec/internal_test.md) |
+| JTAG | RUNBIST instruction, Run-Test/Idle execution and result scan | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/776b01ed739c52dc2cbf653abfdd6f59350cd812/spec/internal_test.md) |
 | CAN | CAN FD transmitter delay compensation with automatic measurement and manual delay | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/4e84529f9cd06ef5cb03da35945d4996712af5c1/spec/transmitter_delay_compensation.md) |
 | CAN | Overload frame generation, reactive overload, and delimiter recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/4e84529f9cd06ef5cb03da35945d4996712af5c1/spec/overload_restricted.md) |
 | CAN | Restricted operation with valid-frame ACK and suppressed frame/error/overload transmission | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/4e84529f9cd06ef5cb03da35945d4996712af5c1/spec/overload_restricted.md) |
@@ -55,8 +55,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | I2C/SMBus | Clock-low timeout detection and automatic SMBus target interface recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/smbus_clock_timeout.md) |
 | AHB-Lite | Multi-layer routing with concurrent access to independent targets and per-target arbitration | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/198ae1a2d3ad1337ce764b0947ce275ca22f86f8/spec/multi_layer.md) |
 | TL-UL | Independent-clock A and D transport between a requester, socket or target | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/04fcfa133932211cbc0800785f8e3933a382dc3e/spec/async_link.md) |
-| JTAG | BSDL KEEPER disable result in mapped TAP and generated resolved pad models | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/ff69256c80c2767b6ba98cf48ae17cfde60e2f7d/spec/bsdl_keeper.md) |
-| JTAG | BSDL COMPLIANCE_PATTERNS decoding and pin-qualified TAP participation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/ff69256c80c2767b6ba98cf48ae17cfde60e2f7d/spec/compliance_patterns.md) |
+| JTAG | BSDL KEEPER disable result in mapped TAP and generated resolved pad models | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/776b01ed739c52dc2cbf653abfdd6f59350cd812/spec/bsdl_keeper.md) |
+| JTAG | BSDL COMPLIANCE_PATTERNS decoding and pin-qualified TAP participation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/776b01ed739c52dc2cbf653abfdd6f59350cd812/spec/compliance_patterns.md) |
 | USB 2.0 | SYNCH_FRAME for isochronous endpoints across FS/HS, with passive observation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/643330cfe436b4338b16f8d04f57712acafaa9c8/spec/synch_frame.md) |
 | SPI | Dedicated four-byte address read, program and erase commands with passive decoding | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/f4a2ffa103d714fdef0a289aec23d67abab120ad/spec/dedicated_4byte.md) |
 | SPI | SFDP 4BAIT capability discovery and four-byte erase opcode selection by sector map | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/f4a2ffa103d714fdef0a289aec23d67abab120ad/spec/sfdp_4bait.md) |
@@ -82,13 +82,16 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | TL-UL | D handshake source lifetime, malformed duplicate ordering and zero-latency response pairing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/04fcfa133932211cbc0800785f8e3933a382dc3e/spec/source_pool.md) |
 | HyperBus | Single-die HyperRAM Hybrid Sleep, retained data and CS wake timing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/hybrid_sleep.md) |
 | HyperBus | HyperRAM CR1 partial-array refresh selection and retention behavior | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/partial_array_refresh.md) |
-| JTAG | BSDL-defined read-only USERCODE, mixed-chain scanning and passive code extraction | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/ff69256c80c2767b6ba98cf48ae17cfde60e2f7d/spec/usercode.md) |
+| JTAG | BSDL-defined read-only USERCODE, mixed-chain scanning and passive code extraction | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/776b01ed739c52dc2cbf653abfdd6f59350cd812/spec/usercode.md) |
 | I2S / TDM | Mid-frame BCLK gap detection, responder resynchronization and passive partial-frame reports | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/blob/8fba034ae9c4b3cbb29a5a6a685a3d32b1ce4d10/spec/bclk_gap_timeout.md) |
 | GPIO | Per-pad filtered edge and level IRQs with sticky state, masked delivery and event injection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/3ee2bddbaebbd31e556f0664d6ce136abca30d68/spec/interrupts.md) |
 | AXI4-Stream | Full-width output for sinks without TKEEP, with null compaction and TLAST folding | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4f24fe7dc82b06d7f79e8492a9facc31987662a7/spec/no_keep_output.md) |
 | CAN | Passive error delimiter and overload observation after nominal-rate violations | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/4e84529f9cd06ef5cb03da35945d4996712af5c1/spec/passive_error_spacing.md) |
 | CAN FD | Passive nominal-rate reacquisition after errors during the fast data phase | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/4e84529f9cd06ef5cb03da35945d4996712af5c1/spec/passive_error_spacing.md) |
+| JTAG | Derive mixed-chain DR widths from BSDL REGISTER_ACCESS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/776b01ed739c52dc2cbf653abfdd6f59350cd812/spec/tap_chain.md#bsdl-register-associations) |
+| JTAG | Generate passive opcode-to-DR mappings from BSDL REGISTER_ACCESS | Open | [Current passive configuration API](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/776b01ed739c52dc2cbf653abfdd6f59350cd812/spec/passive_paths.md) |
+| JTAG | Generate responder custom DR mappings from BSDL REGISTER_ACCESS | Open | [Current responder configuration API](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/776b01ed739c52dc2cbf653abfdd6f59350cd812/spec/tap_chain.md#responder) |
 
 ## Published cycle
 
-Added nominal-rate reacquisition for the passive CAN FD monitor after a sampled dominant violation in the fast phase. The catalog inventory now has 75 implemented milestones.
+Added BSDL register access support for JTAG mixed-chain scan planning. The inventory adds this implemented milestone and two open milestones for passive and responder configuration.
