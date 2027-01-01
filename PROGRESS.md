@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 4 of 15 (26.7%) |
-| Implemented milestones in this inventory | 12 of 16 (75.0%) |
+| Implemented milestones in this inventory | 13 of 16 (81.3%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -13,11 +13,11 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 
 | VIP | Milestone | Implementation | Evidence |
 | --- | --- | --- | --- |
-| AXI4-Stream | Per-byte TUSER padding, trimming and absent fields | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/6874a36258ea087c3871b69b45c85776459003e2/spec/user_width_matching.md) |
-| AXI4-Stream | Optional source signals and generated TLAST | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/6874a36258ea087c3871b69b45c85776459003e2/spec/optional_sidebands.md) |
-| AXI4-Stream | Independent TUSER widths on multicast switch ports | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/6874a36258ea087c3871b69b45c85776459003e2/spec/switch_user_widths.md) |
-| AXI4-Stream | Metadata-only repacking with and without source TKEEP | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/6874a36258ea087c3871b69b45c85776459003e2/spec/metadata_only.md) |
-| AXI4-Stream | Continuous_Packets profile with packet-only arbitration | Open | [Specification](https://documentation-service.arm.com/static/64819f1516f0f201aa6b963c#page=38) |
+| AXI4-Stream | Per-byte TUSER padding, trimming and absent fields | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4edeb939c329bb103c7d117beedeb3ef876f5d28/spec/user_width_matching.md) |
+| AXI4-Stream | Optional source signals and generated TLAST | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4edeb939c329bb103c7d117beedeb3ef876f5d28/spec/optional_sidebands.md) |
+| AXI4-Stream | Independent TUSER widths on multicast switch ports | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4edeb939c329bb103c7d117beedeb3ef876f5d28/spec/switch_user_widths.md) |
+| AXI4-Stream | Metadata-only repacking with and without source TKEEP | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4edeb939c329bb103c7d117beedeb3ef876f5d28/spec/metadata_only.md) |
+| AXI4-Stream | Continuous_Packets profile with packet-only arbitration | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/4edeb939c329bb103c7d117beedeb3ef876f5d28/spec/continuous_packets.md) |
 | AXI4-Stream | Adapt streams for sinks without position-byte support | Open | [Specification](https://documentation-service.arm.com/static/64819f1516f0f201aa6b963c#page=36) |
 | HyperBus | Page and row boundary pauses on RWDS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/3048d44d9f058e5cac44f7c71df9878e130c5fce/spec/read_pauses.md) |
 | HyperBus | Distributed refresh and CR1 timing selection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/3048d44d9f058e5cac44f7c71df9878e130c5fce/spec/refresh_windows.md) |
@@ -32,4 +32,4 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 
 ## Published cycle
 
-Added metadata-only AXI4-Stream conversion. The initial milestone inventory covers AXI4-Stream, HyperBus, USB 2.0 and I3C.
+Added continuous packet arbitration and input-shape enforcement on the AXI4-Stream switch. One open milestone moved to implemented.
