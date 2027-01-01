@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 6 of 15 (40%) |
-| Implemented milestones in this inventory | 20 of 22 (90.9%) |
+| Implemented milestones in this inventory | 22 of 22 (100%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -32,10 +32,10 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | JTAG | BSDL cell layout, distinct SAMPLE/PRELOAD, and shared controls in controller and responder | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/253d0a49ef7591ec24007fa8b668faeeda35f2b2/spec/bsdl_tap_map.md) |
 | JTAG | INTEST core input stimulus, output capture and controlled single stepping | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/253d0a49ef7591ec24007fa8b668faeeda35f2b2/spec/internal_test.md) |
 | JTAG | RUNBIST instruction, Run-Test/Idle execution and result scan | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/253d0a49ef7591ec24007fa8b668faeeda35f2b2/spec/internal_test.md) |
-| CAN | CAN FD transmitter delay compensation with automatic measurement and manual delay | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/81f8e3356ea53f48d2361cafd79ffa6d540b0b3a/spec/transmitter_delay_compensation.md) |
-| CAN | Overload frame generation, reactive overload, and delimiter recovery | Open | [Bosch CAN 2.0, Part B](https://ptacts.uspto.gov/ptacts/public-informations/petitions/1513935/download-documents?artifactId=Ds9KdCdqg6fsTsvFP9IYLRq7ENGrtOCQ12F2-agfmbxgf92MpnmdF4o#page=54) |
-| CAN | Restricted operation with valid-frame ACK and suppressed frame/error/overload transmission | Open | [Bosch M_CAN user manual, section 3.1.5](https://www.bosch-semiconductors.com/media/ip_modules/pdf_2/m_can/mcan_users_manual_v331.pdf#page=71) |
+| CAN | CAN FD transmitter delay compensation with automatic measurement and manual delay | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/eeff01ed649fd06e9a834efa178e295dee4a137b/spec/transmitter_delay_compensation.md) |
+| CAN | Overload frame generation, reactive overload, and delimiter recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/eeff01ed649fd06e9a834efa178e295dee4a137b/spec/overload_restricted.md) |
+| CAN | Restricted operation with valid-frame ACK and suppressed frame/error/overload transmission | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_CAN_VIP/blob/eeff01ed649fd06e9a834efa178e295dee4a137b/spec/overload_restricted.md) |
 
 ## Published cycle
 
-Added automatic and manual CAN FD transmitter delay compensation, secondary samples across multiple bit periods, and UVM timing diagnostics. Added CAN overload frames and restricted operation as open items.
+Added CAN overload transmission and recovery, passive overload recognition, and restricted reception with valid-frame ACK and fault-counter freeze.
