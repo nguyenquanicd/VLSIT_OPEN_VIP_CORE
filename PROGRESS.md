@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 81 of 83 (97.6%) |
+| Implemented milestones in this inventory | 82 of 83 (98.8%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -23,8 +23,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | HyperBus | Distributed refresh and CR1 timing selection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/refresh_windows.md) |
 | HyperBus | Active Clock Stop for reads and writes | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/active_clock_stop.md) |
 | HyperBus | 128 Mb stacked-device addressing and die-boundary segmentation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5680c06825dfd734f70a5f65a022ac947e032834/spec/hyperram128.md) |
-| USB 2.0 | Self-powered hub with unswitched VBUS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/56e107f3a691a2cc2afdeca2f9292a5b2b0217e0/spec/hub_unswitched_power.md) |
-| USB 2.0 | Set Hub Descriptor through EP0 | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/56e107f3a691a2cc2afdeca2f9292a5b2b0217e0/spec/hub_descriptor_update.md) |
+| USB 2.0 | Self-powered hub with unswitched VBUS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/d6174f16f549ef2f716de5d61fb5c4be04addfab/spec/hub_unswitched_power.md) |
+| USB 2.0 | Set Hub Descriptor through EP0 | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/d6174f16f549ef2f716de5d61fb5c4be04addfab/spec/hub_descriptor_update.md) |
 | I3C | Exchange timing CCCs in SDR and HDR-BT | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/exchange_timing_cccs.md) |
 | I3C | Async Mode 0 IBI timestamping | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/mode0_ibi.md) |
 | I3C | Multi-Lane preparation before controller handoff | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/handoff_lanes.md) |
@@ -57,7 +57,7 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | TL-UL | Independent-clock A and D transport between a requester, socket or target | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/04fcfa133932211cbc0800785f8e3933a382dc3e/spec/async_link.md) |
 | JTAG | BSDL KEEPER disable result in mapped TAP and generated resolved pad models | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/9a42cc7acb1f2b995fa4c7033971b9b1836749cf/spec/bsdl_keeper.md) |
 | JTAG | BSDL COMPLIANCE_PATTERNS decoding and pin-qualified TAP participation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/9a42cc7acb1f2b995fa4c7033971b9b1836749cf/spec/compliance_patterns.md) |
-| USB 2.0 | SYNCH_FRAME for isochronous endpoints across FS/HS, with passive observation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/56e107f3a691a2cc2afdeca2f9292a5b2b0217e0/spec/synch_frame.md) |
+| USB 2.0 | SYNCH_FRAME for isochronous endpoints across FS/HS, with passive observation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/d6174f16f549ef2f716de5d61fb5c4be04addfab/spec/synch_frame.md) |
 | SPI | Dedicated four-byte address read, program and erase commands with passive decoding | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/f4a2ffa103d714fdef0a289aec23d67abab120ad/spec/dedicated_4byte.md) |
 | SPI | SFDP 4BAIT capability discovery and four-byte erase opcode selection by sector map | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/f4a2ffa103d714fdef0a289aec23d67abab120ad/spec/sfdp_4bait.md) |
 | SPI | SFDP-driven dedicated four-byte Dual I/O and Quad I/O reads using BFPT mode and dummy timing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/f4a2ffa103d714fdef0a289aec23d67abab120ad/spec/sfdp_io_reads.md) |
@@ -70,8 +70,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | I2C / SMBus | Controller detection of a continuous SCL low interval and STOP recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/smbus_controller_clock_timeout.md) |
 | UART | RS-485 driver-enable lead, guard and responder turnaround | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/272e11bcf89b17c80adf3eeeec954189b7c83d4b/spec/rs485_direction.md) |
 | UART | RS-485 driver enable across automatic and legacy controller transmit paths | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/272e11bcf89b17c80adf3eeeec954189b7c83d4b/spec/rs485_direction.md) |
-| USB 2.0 | FS and HS responder profiles with Device Qualifier and Other-Speed Configuration descriptors | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/56e107f3a691a2cc2afdeca2f9292a5b2b0217e0/spec/dual_speed_descriptors.md) |
-| USB 2.0 | Structured host discovery of Device Qualifier and Other-Speed Configurations | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/56e107f3a691a2cc2afdeca2f9292a5b2b0217e0/spec/dual_speed_descriptors.md#host-discovery) |
+| USB 2.0 | FS and HS responder profiles with Device Qualifier and Other-Speed Configuration descriptors | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/d6174f16f549ef2f716de5d61fb5c4be04addfab/spec/dual_speed_descriptors.md) |
+| USB 2.0 | Structured host discovery of Device Qualifier and Other-Speed Configurations | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/d6174f16f549ef2f716de5d61fb5c4be04addfab/spec/dual_speed_descriptors.md#host-discovery) |
 | SPI | SFDP-driven dedicated four-byte 1-4-4 Quad I/O page programming | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/f4a2ffa103d714fdef0a289aec23d67abab120ad/spec/sfdp_quad_program.md) |
 | SPI | BFPT-derived mode and wait clocks for dedicated Dual and Quad Output reads | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/f4a2ffa103d714fdef0a289aec23d67abab120ad/spec/sfdp_io_reads.md) |
 | APB5 | Address- and PAS-routed PWAKEUP with requester lead, tail and matched parity | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/669fd1cbe4a4c847d30874cf99bf42e446395076/spec/wake_routing.md) |
@@ -92,11 +92,11 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | JTAG | Generate passive opcode-to-DR mappings from BSDL REGISTER_ACCESS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/9a42cc7acb1f2b995fa4c7033971b9b1836749cf/spec/passive_paths.md#generate-paths-from-bsdl) |
 | JTAG | Generate responder custom DR mappings from BSDL REGISTER_ACCESS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/9a42cc7acb1f2b995fa4c7033971b9b1836749cf/spec/tap_chain.md#configure-custom-dr-paths-from-bsdl) |
 | UART | One-character idle line events with continuous RX and independent passive TX/RX observation | Implemented | [Continuous RX](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/272e11bcf89b17c80adf3eeeec954189b7c83d4b/spec/continuous_rx.md#idle-line-events) · [Passive monitor](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/272e11bcf89b17c80adf3eeeec954189b7c83d4b/spec/monitor.md#passive-idle-line-events) |
-| USB20 | Passive EXT/LPM token pair and handshake decoding | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/56e107f3a691a2cc2afdeca2f9292a5b2b0217e0/spec/lpm.md) |
-| USB20 | Host EXT/LPM request generation and handshake handling | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/56e107f3a691a2cc2afdeca2f9292a5b2b0217e0/spec/lpm.md#host-request-service) |
+| USB20 | Passive EXT/LPM token pair and handshake decoding | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/d6174f16f549ef2f716de5d61fb5c4be04addfab/spec/lpm.md) |
+| USB20 | Host EXT/LPM request generation and handshake handling | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/d6174f16f549ef2f716de5d61fb5c4be04addfab/spec/lpm.md#host-request-service) |
 | USB20 | LPM responder admission, L1 entry and resume or remote wake signaling | Open | [USB 2.0 LPM ECN, sections 2 and 4](https://kyb.fei.tuke.sk/PSvR/Literatura/USB2.pdf#page=8) |
-| USB20 | BOS and USB 2.0 Extension capability advertisement and discovery for LPM | Open | [USB 2.0 LPM ECN, section 3](https://kyb.fei.tuke.sk/PSvR/Literatura/USB2.pdf#page=9) |
+| USB20 | BOS and USB 2.0 Extension capability advertisement and discovery for LPM | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/d6174f16f549ef2f716de5d61fb5c4be04addfab/spec/lpm.md#bos-capability-advertisement-and-discovery) |
 
 ## Published cycle
 
-Added the USB 2.0 LPM host request service for full-speed and high-speed links. Responder L1 signaling and BOS capability discovery remain open.
+Added USB BOS advertisement and discovery of LPM support for full-speed and high-speed devices. Responder L1 signaling remains open.
