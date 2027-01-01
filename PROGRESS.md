@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 78 of 78 (100%) |
+| Implemented milestones in this inventory | 79 of 79 (100%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -49,7 +49,7 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | GPIO | Per-pad electrical calibration with mixed supplies, independent pull resistances and optional input hysteresis | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/3ee2bddbaebbd31e556f0664d6ce136abca30d68/spec/pad_calibration.md) |
 | I2S | Explicit return windows with arbitrary offsets, responder playback and passive gap diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/blob/8fba034ae9c4b3cbb29a5a6a685a3d32b1ce4d10/spec/return_windows.md) |
 | TL-UL | Multi-host socket with source ID namespaces, round-robin arbitration and out-of-order reply routing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/04fcfa133932211cbc0800785f8e3933a382dc3e/spec/host_socket.md) |
-| UART | Bounded multi-edge baud training with parity and stop pattern checks and retry | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/058c0a3af51721ff4bb1d21fed708ce9bb5565ed/spec/edge_training.md) |
+| UART | Bounded multi-edge baud training with parity and stop pattern checks and retry | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/272e11bcf89b17c80adf3eeeec954189b7c83d4b/spec/edge_training.md) |
 | TL-UL | One-to-many address routing with independent target replies and local decode-error completion | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/04fcfa133932211cbc0800785f8e3933a382dc3e/spec/device_socket.md) |
 | I2C | Explicit bounded bus clear with pulse count, STOP and distinct SDA/SCL diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/bounded_bus_clear.md) |
 | I2C/SMBus | Clock-low timeout detection and automatic SMBus target interface recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/smbus_clock_timeout.md) |
@@ -68,8 +68,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | I2C / SMBus | Cumulative target-driven stretch budget across START, repeated START and STOP | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/smbus_stretch_limit.md) |
 | I2C / SMBus | Controller clock extension budget per byte | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/smbus_controller_stretch.md) |
 | I2C / SMBus | Controller detection of a continuous SCL low interval and STOP recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/4eb1e7c4680951ae881eb16600c20cb07e9f7444/spec/smbus_controller_clock_timeout.md) |
-| UART | RS-485 driver-enable lead, guard and responder turnaround | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/058c0a3af51721ff4bb1d21fed708ce9bb5565ed/spec/rs485_direction.md) |
-| UART | RS-485 driver enable across automatic and legacy controller transmit paths | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/058c0a3af51721ff4bb1d21fed708ce9bb5565ed/spec/rs485_direction.md) |
+| UART | RS-485 driver-enable lead, guard and responder turnaround | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/272e11bcf89b17c80adf3eeeec954189b7c83d4b/spec/rs485_direction.md) |
+| UART | RS-485 driver enable across automatic and legacy controller transmit paths | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/272e11bcf89b17c80adf3eeeec954189b7c83d4b/spec/rs485_direction.md) |
 | USB 2.0 | FS and HS responder profiles with Device Qualifier and Other-Speed Configuration descriptors | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/643330cfe436b4338b16f8d04f57712acafaa9c8/spec/dual_speed_descriptors.md) |
 | USB 2.0 | Structured host discovery of Device Qualifier and Other-Speed Configurations | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_USB20_VIP/blob/643330cfe436b4338b16f8d04f57712acafaa9c8/spec/dual_speed_descriptors.md#host-discovery) |
 | SPI | SFDP-driven dedicated four-byte 1-4-4 Quad I/O page programming | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/f4a2ffa103d714fdef0a289aec23d67abab120ad/spec/sfdp_quad_program.md) |
@@ -91,7 +91,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | JTAG | Derive mixed-chain DR widths from BSDL REGISTER_ACCESS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/9a42cc7acb1f2b995fa4c7033971b9b1836749cf/spec/tap_chain.md#bsdl-register-associations) |
 | JTAG | Generate passive opcode-to-DR mappings from BSDL REGISTER_ACCESS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/9a42cc7acb1f2b995fa4c7033971b9b1836749cf/spec/passive_paths.md#generate-paths-from-bsdl) |
 | JTAG | Generate responder custom DR mappings from BSDL REGISTER_ACCESS | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/9a42cc7acb1f2b995fa4c7033971b9b1836749cf/spec/tap_chain.md#configure-custom-dr-paths-from-bsdl) |
+| UART | One-character idle line events with continuous RX and independent passive TX/RX observation | Implemented | [Continuous RX](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/272e11bcf89b17c80adf3eeeec954189b7c83d4b/spec/continuous_rx.md#idle-line-events) · [Passive monitor](https://github.com/nguyenquanicd/VLSIT_UART_VIP/blob/272e11bcf89b17c80adf3eeeec954189b7c83d4b/spec/monitor.md#passive-idle-line-events) |
 
 ## Published cycle
 
-Added BSDL register access output for passive JTAG opcode-to-DR paths and custom responder DR geometry. Both implementation milestones are now catalogued.
+Added optional UART idle line events for continuous RX and independent passive TX/RX observation. The idle interval follows the format of the most recent valid character.
