@@ -4,7 +4,7 @@
 | --- | --- |
 | VIP repositories with source implementation in the catalog | 15 of 15 (100%) |
 | VIPs represented in the milestone inventory below | 15 of 15 (100%) |
-| Implemented milestones in this inventory | 107 of 107 (100%) |
+| Implemented milestones in this inventory | 108 of 108 (100%) |
 | Full protocol feature completion | Pending a complete feature inventory across all 15 VIPs |
 
 Each milestone counts once. Implemented rows link to source documentation at a catalog-pinned commit. Open rows link to the applicable specification. The milestone list is being expanded, so its denominator can grow while implementation advances. Gate review and runtime verification are deferred.
@@ -44,7 +44,7 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | SPI | Dual I/O continuous read with opcode omission and mode exit | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_SPI_VIP/blob/d16b4058ce57156066b2928baf6a938b0a4a722e/spec/qpi_dual_io.md) |
 | AXI | AXI4-Lite manager, subordinate and passive roles with optional ordered ID reflection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/74d8b0ab6ebdb342a9ab2a6ef12bc848af9f20cc/spec/axi4_lite.md) |
 | AXI | Full AXI burst-to-Lite conversion with address progression, width conversion and response aggregation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI_VIP/blob/74d8b0ab6ebdb342a9ab2a6ef12bc848af9f20cc/spec/axi_to_lite.md) |
-| AHB-Lite | Shared same-clock bus with pin-only round-robin arbitration and routed data phases | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/198ae1a2d3ad1337ce764b0947ce275ca22f86f8/spec/shared_bus.md) |
+| AHB-Lite | Shared same-clock bus with pin-only round-robin arbitration and routed data phases | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/a0aabe813c8f88ac7e1b0416af916684360c85de/spec/shared_bus.md) |
 | APB | APB5 physical address space routing with per-target masks and local rejection | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/669fd1cbe4a4c847d30874cf99bf42e446395076/spec/pas_routing.md) |
 | GPIO | Per-pad electrical calibration with mixed supplies, independent pull resistances and optional input hysteresis | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_GPIO_VIP/blob/3ee2bddbaebbd31e556f0664d6ce136abca30d68/spec/pad_calibration.md) |
 | I2S | Explicit return windows with arbitrary offsets, responder playback and passive gap diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2S_VIP/blob/a0a28c561bd550c3a81746cec7426c27e6bb8816/spec/return_windows.md) |
@@ -53,7 +53,7 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | TL-UL | One-to-many address routing with independent target replies and local decode-error completion | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/04fcfa133932211cbc0800785f8e3933a382dc3e/spec/device_socket.md) |
 | I2C | Explicit bounded bus clear with pulse count, STOP and distinct SDA/SCL diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e40c64ff7d29db54a21cc4c0eb0d9297aea92240/spec/bounded_bus_clear.md) |
 | I2C/SMBus | Clock-low timeout detection and automatic SMBus target interface recovery | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e40c64ff7d29db54a21cc4c0eb0d9297aea92240/spec/smbus_clock_timeout.md) |
-| AHB-Lite | Multi-layer routing with concurrent access to independent targets and per-target arbitration | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/198ae1a2d3ad1337ce764b0947ce275ca22f86f8/spec/multi_layer.md) |
+| AHB-Lite | Multi-layer routing with concurrent access to independent targets and per-target arbitration | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/a0aabe813c8f88ac7e1b0416af916684360c85de/spec/multi_layer.md) |
 | TL-UL | Independent-clock A and D transport between a requester, socket or target | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/04fcfa133932211cbc0800785f8e3933a382dc3e/spec/async_link.md) |
 | JTAG | BSDL KEEPER disable result in mapped TAP and generated resolved pad models | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/410cd30fd3504e65006a4dc7727a2e6d603d558e/spec/bsdl_keeper.md) |
 | JTAG | BSDL COMPLIANCE_PATTERNS decoding and pin-qualified TAP participation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/410cd30fd3504e65006a4dc7727a2e6d603d558e/spec/compliance_patterns.md) |
@@ -77,8 +77,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | APB5 | Address- and PAS-routed PWAKEUP with requester lead, tail and matched parity | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/669fd1cbe4a4c847d30874cf99bf42e446395076/spec/wake_routing.md) |
 | APB5 | Completer startup that requires PWAKEUP before asserting PREADY | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_APB_VIP/blob/669fd1cbe4a4c847d30874cf99bf42e446395076/spec/wake_routing.md#completer-startup-that-requires-wake) |
 | I3C | SDR SETAASA for known static-address targets with grouped identity confirmation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I3C_VIP/blob/e54018624422b4ff518c69f09d6e2dd253551a64/spec/setaasa.md) |
-| AHB-Lite | BE32 byte services, sparse storage, passive lanes and width conversion | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/198ae1a2d3ad1337ce764b0947ce275ca22f86f8/spec/be32_lanes.md) |
-| AHB-Lite | BE32-aware register adapter and passive register prediction | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/198ae1a2d3ad1337ce764b0947ce275ca22f86f8/spec/be32_lanes.md) |
+| AHB-Lite | BE32 byte services, sparse storage, passive lanes and width conversion | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/a0aabe813c8f88ac7e1b0416af916684360c85de/spec/be32_lanes.md) |
+| AHB-Lite | BE32-aware register adapter and passive register prediction | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/a0aabe813c8f88ac7e1b0416af916684360c85de/spec/be32_lanes.md) |
 | TL-UL | D handshake source lifetime, malformed duplicate ordering and zero-latency response pairing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_TLUL_VIP/blob/04fcfa133932211cbc0800785f8e3933a382dc3e/spec/source_pool.md) |
 | HyperBus | Single-die HyperRAM Hybrid Sleep, retained data and CS wake timing | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5de22ca73778ebdd686ea5df21411616c2d442b6/spec/hybrid_sleep.md) |
 | HyperBus | HyperRAM CR1 partial-array refresh selection and retention behavior | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_HYPERBUS_VIP/blob/5de22ca73778ebdd686ea5df21411616c2d442b6/spec/partial_array_refresh.md) |
@@ -120,7 +120,8 @@ Each milestone counts once. Implemented rows link to source documentation at a c
 | AXI4-Stream | Complete Continuous_Packets admission before routing with oversized, malformed and timed-out packet isolation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AXI4S_VIP/blob/62afe6e13695136335bef7edfcc020bb889e1c4b/spec/packet_guard.md) |
 | I2C | Ultra Fast-mode target and passive pin timing with per-segment clock, data and framing diagnostics | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_I2C_VIP/blob/e40c64ff7d29db54a21cc4c0eb0d9297aea92240/spec/ultra_fast_mode.md#timing-at-the-receive-pins) |
 | JTAG | SVF scan compilation with TAP transitions, header and trailer bits and masked TDO replay | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_JTAG_VIP/blob/410cd30fd3504e65006a4dc7727a2e6d603d558e/spec/svf_replay.md) |
+| AHB-Lite | Atomic matrix address remap after transfer drain, locked sequence release and window validation | Implemented | [Pinned source documentation](https://github.com/nguyenquanicd/VLSIT_AHBLITE_VIP/blob/a0aabe813c8f88ac7e1b0416af916684360c85de/spec/map_update.md) |
 
 ## Published cycle
 
-Added bounded JTAG SVF compilation and TAP replay with scan framing, state paths, clock dwell, and masked TDO comparisons.
+Added atomic runtime AHB-Lite address map updates after matrix drain, with mask overlap rejection, a bounded wait option and map version reporting.
